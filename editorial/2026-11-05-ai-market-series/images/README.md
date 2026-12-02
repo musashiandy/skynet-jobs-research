@@ -1,5 +1,7 @@
 # Article cover illustrations
 
+> Historical preparation status below. Superseded for publication authorization and timing by the [December 1 weekly release plan](../../../data-notes/2026-12-01-weekly-article-release.md). The November 20 preparation manifest preserves its original hashes.
+
 Created November 9, 2026 using the built-in **image_gen** tool and the imagegen skill. Current status: **cover 01 published November 18; covers 02–03 released November 20 with their articles; seven covers unpublished**.
 
 Ten distinct editorial concepts accompany the [full article drafts](../drafts/README.md). The palette follows the existing Skynet Jobs covers: charcoal/navy with cyan/teal and restrained amber. The illustrations have no article text, logos, statistical labels, or imitation data charts.

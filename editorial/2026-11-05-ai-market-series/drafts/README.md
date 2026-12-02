@@ -1,5 +1,7 @@
 # Ten full article drafts
 
+> Historical preparation status below. Superseded for publication authorization and timing by the [December 1 weekly release plan](../../../data-notes/2026-12-01-weekly-article-release.md). The November 20 preparation manifest preserves its original hashes.
+
 Originally drafted **November 7, 2026**; articles **04–10 edited and research checked November 20, 2026, America/New_York**. Current status: **article 01 published November 18; articles 02–03 released November 20 with November 19/20 article dates; seven articles prepared for publication November 20 and still unpublished**.
 
 Each article contains a complete narrative, practical implications for readers, inline source links, and source notes. Prepared articles are approximately 1,100–1,450 words including metadata and source notes. The original [November 5 briefs](../README.md) remain available as the planning record.

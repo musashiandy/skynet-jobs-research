@@ -7,3 +7,5 @@ Do not store private subscriber data, secrets, AWS identifiers, or unpublished p
 - [November 20 hiring and banking publication](2026-11-20-hiring-and-banking-publication.md): sources, requested article dates, cover checksums and deployment status.
 
 - [November 20 preparation of seven remaining articles](2026-11-20-seven-article-preparation.md): copy, source refresh, editorial quality assessment and unpublished status.
+
+- [December 1 weekly article authorization and release evidence](2026-12-01-weekly-article-release.md).

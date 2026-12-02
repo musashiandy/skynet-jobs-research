@@ -4,10 +4,12 @@ description: "Commercial robotics data offer a clearer view of physical automati
 status: draft
 published: false
 drafted: 2026-11-07
-research_checked: 2026-11-20
+research_checked: 2026-12-01
 editorial_prepared: 2026-11-20
 editorial_status: publication_ready
-publication_authorization: pending
+publication_authorization: granted
+publication_authorized: 2026-12-01
+publication_scheduled_for: 2026-11-27
 cover_image: "../images/08-robots-beyond-the-demo.webp"
 cover_alt: "A compact material-handling cart and an industrial arm illustrate practical warehouse automation."
 cover_caption: "AI-generated conceptual illustration; not actual data or a photographed deployment."
@@ -75,7 +77,7 @@ That approach leaves room for both displacement and useful new work without inve
 
 ## Source notes
 
-Research checked November 20, 2026.
+Research checked November 20, 2026; both IFR releases rechecked December 1, 2026. Article date assigned November 27; actual release verification is recorded in the December 1 publication record.
 
 - **IFR, September 24, 2026:** industry-association estimates of 2025 industrial robot stock and installations; adoption statistics do not identify staffing effects. S15.
 - **IFR, September 30, 2026:** service-robot and humanoid market categories, also measuring 2025; sales do not establish utilization or equivalent human labor. S16.

@@ -1,0 +1,57 @@
+{
+  "authorized": "2026-12-01",
+  "timezone": "America/New_York",
+  "anchor_date": "2026-11-20",
+  "publication_time": "Fridays at 12:05 p.m. America/New_York; first installment released separately with November 27 article date",
+  "articles": [
+    {
+      "source_file": "editorial/2026-11-05-ai-market-series/drafts/08-robots-beyond-the-demo.md",
+      "scheduled_for": "2026-11-27",
+      "url": "https://jobs.skynetproxy.com/analysis/robots-beyond-the-humanoid-demo",
+      "sha256": "fa8a534da1d286ace1fea910dda2838d459107393681f2230624f86c4d43a8e3",
+      "status": "authorized_for_release"
+    },
+    {
+      "source_file": "editorial/2026-11-05-ai-market-series/drafts/10-beyond-just-reskill.md",
+      "scheduled_for": "2026-12-04",
+      "url": "https://jobs.skynetproxy.com/analysis/beyond-just-reskill-career-transition-plan",
+      "sha256": "811234abeca569a02c9dccb9f31f88734a2f763c232d1c769f53e2de648c0f44",
+      "status": "scheduled"
+    },
+    {
+      "source_file": "editorial/2026-11-05-ai-market-series/drafts/09-freelance-volume-and-value.md",
+      "scheduled_for": "2026-12-11",
+      "url": "https://jobs.skynetproxy.com/analysis/freelance-ai-work-volume-and-contract-value",
+      "sha256": "0c7b3ae92caa89d3f40ca42a6a7dc385121b0e9a8ff16498eb44a41f2146cc94",
+      "status": "scheduled"
+    },
+    {
+      "source_file": "editorial/2026-11-05-ai-market-series/drafts/04-ai-and-the-longer-workday.md",
+      "scheduled_for": "2026-12-18",
+      "url": "https://jobs.skynetproxy.com/analysis/ai-time-savings-longer-workdays",
+      "sha256": "d03304c00456758e0bc4471b9a086e201b1b07bd063f9efa653da99980de9860",
+      "status": "scheduled"
+    },
+    {
+      "source_file": "editorial/2026-11-05-ai-market-series/drafts/05-coding-productivity-reset.md",
+      "scheduled_for": "2026-12-25",
+      "url": "https://jobs.skynetproxy.com/analysis/ai-coding-productivity-debate-reset",
+      "sha256": "d6cc7455555f31054369bdfc4674f1527aaa0bfb31c0a1b0f1c792b7e5f844ec",
+      "status": "scheduled"
+    },
+    {
+      "source_file": "editorial/2026-11-05-ai-market-series/drafts/06-healthcare-paperwork.md",
+      "scheduled_for": "2027-01-01",
+      "url": "https://jobs.skynetproxy.com/analysis/healthcare-ai-paperwork-and-capacity",
+      "sha256": "72dd8be3c36b8e75128f8906c0dc82b9e660166a31e690f71d5c594b254e8b62",
+      "status": "scheduled"
+    },
+    {
+      "source_file": "editorial/2026-11-05-ai-market-series/drafts/07-legal-ai-economics.md",
+      "scheduled_for": "2027-01-08",
+      "url": "https://jobs.skynetproxy.com/analysis/legal-ai-who-gets-the-savings",
+      "sha256": "e7f5cd0de93dc471c4c538380f5e3da06a6560fb62251e1cf7627c6cb68d2a64",
+      "status": "scheduled"
+    }
+  ]
+}

@@ -6,8 +6,10 @@ published: false
 drafted: 2026-11-07
 research_checked: 2026-11-20
 editorial_prepared: 2026-11-20
-editorial_status: publication_ready
-publication_authorization: pending
+editorial_status: scheduled
+publication_authorization: granted
+publication_authorized: 2026-12-01
+publication_scheduled_for: 2027-01-01
 cover_image: "../images/06-healthcare-paperwork.webp"
 cover_alt: "Blank paperwork becomes a cyan ribbon beside two empty consultation chairs."
 cover_caption: "AI-generated conceptual illustration; not actual data or a photographed deployment."

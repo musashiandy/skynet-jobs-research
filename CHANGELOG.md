@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-01 — weekly article authorization
+
+Approved seven weekly installments dated November 27–January 8. Robotics primary sources rechecked December 1; immediate release is pending deployment verification. The remaining six retain their November 20 research cutoff and are scheduled, not yet published. See [release evidence](data-notes/2026-12-01-weekly-article-release.md).
+
 ## 2026-11-20
 
 - Edited and prepared the seven remaining articles (04–10), refreshed retained claims, added sources S25–S28 and engaged counterevidence, corrected healthcare measurement scope, narrowed legal claims, and documented current source access. Added a preparation audit and content-checksum manifest. All seven remain unpublished; no release dates or publication authorization were invented.

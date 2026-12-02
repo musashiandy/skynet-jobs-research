@@ -6,8 +6,10 @@ published: false
 drafted: 2026-11-07
 research_checked: 2026-11-20
 editorial_prepared: 2026-11-20
-editorial_status: publication_ready
-publication_authorization: pending
+editorial_status: scheduled
+publication_authorization: granted
+publication_authorized: 2026-12-01
+publication_scheduled_for: 2026-12-18
 cover_image: "../images/04-ai-and-the-longer-workday.webp"
 cover_alt: "Cyan sand flows through a glass hourglass into branching channels of additional work."
 cover_caption: "AI-generated conceptual illustration; not actual data or a photographed deployment."

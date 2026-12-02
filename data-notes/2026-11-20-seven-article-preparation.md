@@ -1,5 +1,7 @@
 # Seven articles prepared for publication — November 20, 2026
 
+> Historical preparation status below. Superseded for publication authorization and timing by the [December 1 weekly release plan](2026-12-01-weekly-article-release.md). The November 20 preparation manifest preserves its original hashes.
+
 **Result:** the seven remaining November-series articles have completed this editorial preparation pass. All remain unpublished. Research and copy preparation are dated November 20, 2026, America/New_York. No article dates, release schedule, owner publication approval, interviews, original fieldwork or human editor sign-off have been invented.
 
 Read the [prepared articles](../editorial/2026-11-05-ai-market-series/drafts/README.md), [source refresh](../references/2026-11-20-seven-article-preparation.md) and [content-checksum manifest](../editorial/2026-11-05-ai-market-series/publication-ready-2026-11-20.json).
