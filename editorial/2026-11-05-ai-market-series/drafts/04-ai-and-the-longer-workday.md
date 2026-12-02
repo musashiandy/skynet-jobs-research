@@ -4,7 +4,10 @@ description: "Faster tasks and shorter workdays are different outcomes. The dist
 status: draft
 published: false
 drafted: 2026-11-07
-research_checked: 2026-11-07
+research_checked: 2026-11-20
+editorial_prepared: 2026-11-20
+editorial_status: publication_ready
+publication_authorization: pending
 cover_image: "../images/04-ai-and-the-longer-workday.webp"
 cover_alt: "Cyan sand flows through a glass hourglass into branching channels of additional work."
 cover_caption: "AI-generated conceptual illustration; not actual data or a photographed deployment."
@@ -25,6 +28,14 @@ ActivTrak's October 29 research announcement analyzed digital work patterns for 
 The measure matters. A span between recorded activity can include interruptions and breaks. It is not automatically continuous effort or productive output. People in demanding roles may also be more likely to use AI in the first place. A comparison needs to account for those differences before assigning a cause.
 
 The source is a workplace analytics vendor describing selected monitored organizations. Its commercial interest and the methods missing from the release belong beside the finding. They do not erase the observation; they limit what we can infer from it.
+
+## Evidence that time can come back
+
+A randomized field experiment by Eleanor Wiske Dillon, Sonia Jaffe, Nicole Immorlica, and Christopher Stanton points in a different direction. Across 66 firms and 7,137 knowledge workers, access to Microsoft 365 Copilot was randomly assigned. The authors estimated that tool users spent about two fewer hours a week on email in the second half of the six-month experiment. They also found a smaller reduction in recorded work outside regular hours. [*Shifting Work Patterns with Generative AI*, version 4](https://arxiv.org/pdf/2504.11436v4).
+
+The email figure is an estimated effect for users induced to adopt by access, rather than the average effect of offering a license to everyone. The study tracks selected Microsoft applications, leaving other work outside its view. Three authors are affiliated with Microsoft Research; this is research involving the tool's vendor, not independent confirmation of every productivity claim.
+
+Still, randomized access makes this stronger evidence about the tool's effect in that setting than a comparison of existing users and non-users. It establishes a credible case for relief. It does not show a two-hour reduction in the total workweek. The contrast with ActivTrak is useful precisely because the studies measure different things: application time and after-hours activity in one case, observed workday spans in the other. Neither result cancels the other out.
 
 ## Faster is a task measure. Better is a value judgment.
 
@@ -68,9 +79,10 @@ The most revealing question after an AI rollout may be a simple one: what became
 
 ## Source notes
 
-Research checked November 7, 2026.
+Research checked November 20, 2026.
 
 - **ActivTrak, October 29, 2026:** issuer-provided release describing observational digital activity, April–September 2026. Workday span is not continuous work or output. Role controls, cohort definitions, and other methods are incomplete in the release. S19.
 - **METR, May 11, 2026:** convenience survey and methodological discussion of perceived speed and value; not a causal productivity measure or the same population as ActivTrak. S08.
+- **Dillon, Jaffe, Immorlica, and Stanton, *Shifting Work Patterns with Generative AI*, arXiv:2504.11436v4:** randomized access; vendor-linked working paper. Version record revised November 13, 2025; PDF cover dated November 17, 2025. User-effect estimates differ from license-offer effects; Microsoft application activity is not total working time. S25.
 
-Full bibliography: [source register](../../../references/2026-11-05-ai-market-series-sources.md). Workflow mechanisms, evaluation suggestions, and the hypothetical process are the article's analysis, not results claimed by either study.
+Full bibliography and current checks: [original source register](../../../references/2026-11-05-ai-market-series-sources.md) and [November 20 refresh](../../../references/2026-11-20-seven-article-preparation.md). Workflow mechanisms, evaluation suggestions, and the hypothetical process are the article's analysis, not results claimed by either study.

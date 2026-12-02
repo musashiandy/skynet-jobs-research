@@ -4,7 +4,10 @@ description: "A useful response to AI-related career pressure must account for t
 status: draft
 published: false
 drafted: 2026-11-07
-research_checked: 2026-11-07
+research_checked: 2026-11-20
+editorial_prepared: 2026-11-20
+editorial_status: publication_ready
+publication_authorization: pending
 cover_image: "../images/10-beyond-just-reskill.webp"
 cover_alt: "A bridge toward a workshop depends on several distinct supports and a carefully constructed path."
 cover_caption: "AI-generated conceptual illustration; not actual data or a photographed deployment."
@@ -24,9 +27,17 @@ McKinsey Global Institute's September report models roughly 11 million U.S. work
 
 The range is useful for thinking about preparation. It is unsuitable as a precise forecast of who will lose a job. It also cannot tell a particular worker whether an opening will exist near them when they complete training.
 
-Even a growing field can be difficult to enter. [Indeed's July analysis](https://hiringlab.indeed.com/2026/07/08/ai-and-job-postings-from-destruction-to-creation/) describes a software vacancy recovery concentrated in senior roles. The related article on [entry-level technology hiring](02-tech-hiring-entry-level.md) explores what that distinction means for beginners. It belongs in every transition plan.
+Even a growing field can be difficult to enter. [Indeed's July analysis](https://hiringlab.indeed.com/2026/07/08/ai-and-job-postings-from-destruction-to-creation/) describes a software vacancy recovery concentrated in senior roles. The related article on [entry-level technology hiring](https://jobs.skynetproxy.com/analysis/tech-hiring-rebound-entry-level-problem) explores what that distinction means for beginners. It belongs in every transition plan.
 
 Someone moving into a different occupation may have substantial work experience and still be new to the destination role. Advice that considers only the number of advertised jobs can miss this entry barrier.
+
+## What a supported pathway has achieved
+
+There is evidence that a substantial transition program can work. A federal evaluation of Year Up randomly assigned 2,544 eligible applicants in 2013–2014. The program served young adults aged 18–24 and combined technical and professional instruction, internships, stipends, and support. Average quarterly earnings in follow-up quarters 23–24 were $1,895 higher for the treatment group, a rounded 28% increase over the comparison group's average. [Fein and Dastrup, *Benefits that Last*, March 2022, Exhibit 2-1](https://www.abtglobal.com/files/insights/reports/2022/year%20up%20long-term%20impact%20report_apr2022.pdf).
+
+That is stronger evidence than a list of occupations expected to grow. It is also a much narrower finding than a promise that any course will pay off. These were eligible young applicants in a particular program before today's generative-AI market. The evaluation tested the package; it cannot isolate the contribution of a course, internship, or stipend. Nor does it establish the same return for an older displaced worker.
+
+The implication for reskilling advice is constructive. Training should be assessed with its route into work and the support that makes attendance possible. The Year Up result gives reason to invest in credible pathways, while leaving the design and likely outcomes of a different program open to scrutiny.
 
 ## Build a route around the actual constraints
 
@@ -76,9 +87,10 @@ AI-related change should make practical career planning more important, not make
 
 ## Source notes
 
-Research checked November 7, 2026.
+Research checked November 20, 2026.
 
 - **McKinsey Global Institute, September 29, 2026:** modeled U.S. labor-demand and pathway scenarios over the next decade, incorporating multiple structural drivers. The estimates are not completed layoffs, guaranteed vacancies, or personalized training advice. S20.
 - **Indeed, July 8, 2026:** platform vacancies through the reported period, including seniority contributions from May 2025–May 2026; postings do not establish placement outcomes. S06.
+- **Fein and Dastrup, Abt Associates for HHS/ACF/OPRE, *Benefits that Last: Long-Term Impact and Cost-Benefit Findings for Year Up*, March 2022:** randomized evaluation; confirmatory earnings result in follow-up quarters 23–24, approximately six years after assignment. Historical program evidence, not an AI-displacement retraining trial. S27.
 
-Full bibliography: [source register](../../../references/2026-11-05-ai-market-series-sources.md). The scorecard, planning process, and proposed employer responses are original analytical recommendations, not validated placement interventions. No specific course, tuition price, or credential purchase is recommended.
+Full bibliography and current checks: [original source register](../../../references/2026-11-05-ai-market-series-sources.md) and [November 20 refresh](../../../references/2026-11-20-seven-article-preparation.md). The scorecard and proposed employer responses are original recommendations. Year Up is a separately evaluated program, not validation of this scorecard. No specific course, tuition price, or credential purchase is recommended.

@@ -1,6 +1,6 @@
 # Ten stories about AI and the labor market
 
-Original brief research cutoff and access date: **November 5, 2026, America/New_York**. Ten full article drafts were completed and research refreshed **November 7, 2026**. Current status: **article 01 published November 18; articles 02–03 released November 20 with November 19/20 article dates; seven articles unpublished, editorial review pending**.
+Original brief research cutoff and access date: **November 5, 2026, America/New_York**. Ten full article drafts were completed and research refreshed **November 7, 2026**. Current status: **article 01 published November 18; articles 02–03 released November 20 with November 19/20 article dates; seven articles prepared November 20 and unpublished**.
 
 **[Read the ten full article drafts](drafts/README.md).** Each has a complete narrative, inline citations, and source notes. The files below preserve the original briefs and outlines.
 
@@ -41,12 +41,12 @@ The public site's JavaScript shell did not expose readable article text during t
 
 ## Publication status
 
-Article 01 was authorized for publication by the project owner on November 18, 2026, with sources rechecked that day. [Read the published article](https://jobs.skynetproxy.com/analysis/ai-is-spreading-why-jobs-numbers-disagree) and its [evidence record](https://github.com/babbabooieq/skynet-jobs-research/blob/main/data-notes/2026-11-18-ai-jobs-numbers.md). The original briefs retain their historical cutoff; articles 02 and 03 are authorized for release November 20 with the requested November 19/20 article dates, and the other seven full drafts remain unpublished. See the [new publication record](../../data-notes/2026-11-20-hiring-and-banking-publication.md) for source refresh and deployment status.
+Article 01 was authorized for publication by the project owner on November 18, 2026, with sources rechecked that day. [Read the published article](https://jobs.skynetproxy.com/analysis/ai-is-spreading-why-jobs-numbers-disagree) and its [evidence record](https://github.com/babbabooieq/skynet-jobs-research/blob/main/data-notes/2026-11-18-ai-jobs-numbers.md). The original briefs retain their historical cutoff; articles 02 and 03 are authorized for release November 20 with the requested November 19/20 article dates, and the other seven full drafts were edited and prepared for publication November 20 but remain unpublished. See the [current preparation record](../../data-notes/2026-11-20-seven-article-preparation.md) and [source refresh](../../references/2026-11-20-seven-article-preparation.md). See the [new publication record](../../data-notes/2026-11-20-hiring-and-banking-publication.md) for source refresh and deployment status.
 
 ## Before publication
 
 1. Refresh time-sensitive sources and check for revisions. Do not describe the research cutoff as an article publication date.
 2. Review the completed analytical drafts. Proposed interviews in the original briefs remain optional reporting leads; the drafts do not claim interviews or unverified employer case studies.
-3. Review denominators, dates, confidence intervals, selection effects, and causal language against the ledger. Record a named editor and review date.
+3. Preserve the November 20 claim boundaries and source notes when transferring the prepared copy. Record owner publication authorization and the release date separately from editorial preparation.
 4. Build original graphics from verified, permitted data or use clearly labeled conceptual illustrations. Do not copy proprietary charts or manufacture missing data.
 5. Apply the website's separate editorial and publishing workflow. This research repository does not publish content to the site at runtime.

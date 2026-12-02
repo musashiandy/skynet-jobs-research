@@ -4,7 +4,10 @@ description: "Commercial robotics data offer a clearer view of physical automati
 status: draft
 published: false
 drafted: 2026-11-07
-research_checked: 2026-11-07
+research_checked: 2026-11-20
+editorial_prepared: 2026-11-20
+editorial_status: publication_ready
+publication_authorization: pending
 cover_image: "../images/08-robots-beyond-the-demo.webp"
 cover_alt: "A compact material-handling cart and an industrial arm illustrate practical warehouse automation."
 cover_caption: "AI-generated conceptual illustration; not actual data or a photographed deployment."
@@ -22,11 +25,15 @@ The latest annual market releases provide a useful starting point. They also sho
 
 The International Federation of Robotics reported in September that approximately five million industrial robots were operating globally in 2025, with more than 600,000 installations during that year. The stock and annual flow are different measures. They describe physical automation, which need not involve generative AI. [IFR industrial robotics release](https://ifr.org/ifr-press-releases/news/five-million-robots-now-operate-in-factories-globally).
 
-Its service-robot release reported 117,500 transport and logistics units sold in 2025. It separately described roughly 7,000 full-size humanoid units sold for commercial and professional applications, along with constraints including teleoperation, maintenance, safety, and business economics. The categories should not be treated as interchangeable worker equivalents. [IFR service robotics release](https://ifr.org/ifr-press-releases/news/global-sales-of-professional-service-robots-surge-24-percent).
+Its service-robot release reported 117,500 transport and logistics units sold in 2025, up 21%. It separately estimated roughly 7,000 full-size humanoid units sold for commercial and professional applications. Full-size here means taller than 140 centimeters; commercial intent does not establish autonomous operation or sustained productive use. The federation describes constraints including teleoperation, maintenance, safety, and business economics. These categories are not interchangeable worker equivalents. [IFR service robotics release](https://ifr.org/ifr-press-releases/news/global-sales-of-professional-service-robots-surge-24-percent).
 
 These are September 2026 publications describing 2025 activity. Calling them current-year installations would shift the evidence forward a year. Nor can a stock of operating industrial machines be added to a year of service-robot sales to create a meaningful employment total.
 
 The useful message is about where to look for operating evidence: paid applications and repeatable tasks, alongside the newer platforms attracting attention.
+
+The global increase also conceals regional differences. IFR reported industrial installations rising 20% in China in 2025 while falling 19% in Japan. That is a warning against reading a worldwide expansion as a uniform acceleration in every local labor market. The figures describe purchases in different markets; they do not explain the causes of the divergence. [IFR industrial release](https://ifr.org/ifr-press-releases/news/five-million-robots-now-operate-in-factories-globally).
+
+IFR is an industry federation, and these are its market estimates. They are useful evidence of adoption, with an institutional interest in the sector's development. Independent evidence about operating performance and workers is still needed before attaching a labor-market outcome to the sales.
 
 ## The job includes what happens around the machine
 
@@ -68,9 +75,9 @@ That approach leaves room for both displacement and useful new work without inve
 
 ## Source notes
 
-Research checked November 7, 2026.
+Research checked November 20, 2026.
 
 - **IFR, September 24, 2026:** industry-association estimates of 2025 industrial robot stock and installations; adoption statistics do not identify staffing effects. S15.
 - **IFR, September 30, 2026:** service-robot and humanoid market categories, also measuring 2025; sales do not establish utilization or equivalent human labor. S16.
 
-Full bibliography: [source register](../../../references/2026-11-05-ai-market-series-sources.md). The warehouse and operating-cost framework are conceptual analysis. No copied industry chart, unverified facility outcome, or robot-to-job conversion is used.
+Full bibliography and current checks: [original source register](../../../references/2026-11-05-ai-market-series-sources.md) and [November 20 refresh](../../../references/2026-11-20-seven-article-preparation.md). The warehouse and operating-cost framework are conceptual analysis. No copied industry chart, unverified facility outcome, or robot-to-job conversion is used.

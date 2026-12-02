@@ -4,7 +4,10 @@ description: "Why growth in AI-related assignments does not automatically mean h
 status: draft
 published: false
 drafted: 2026-11-07
-research_checked: 2026-11-07
+research_checked: 2026-11-20
+editorial_prepared: 2026-11-20
+editorial_status: publication_ready
+publication_authorization: pending
 cover_image: "../images/09-freelance-volume-and-value.webp"
 cover_alt: "Many cyan project tiles contrast with a few detailed amber deliverables and an unmarked balance."
 cover_caption: "AI-generated conceptual illustration; not actual data or a photographed deployment."
@@ -23,6 +26,10 @@ The useful question is what happens to the economics of the whole project.
 Upwork's July research release reported 90% year-over-year growth in generative-AI and creative-production contract starts alongside a 13% decline in per-contract earnings in that category. Its marketplace measures and skilled-worker survey cover different populations. The release does not establish the exact platform comparison endpoints or a change in every worker's hourly pay. [Upwork Research Institute](https://investors.upwork.com/news-releases/news-release-details/upworks-future-workforce-index-2026-how-ai-redefining-value-work).
 
 The combination is worth investigating because it separates quantity from value per assignment. It does not settle the worker's result. A smaller contract may require less effort. The mix of assignments and workers may have changed. Competition and pricing pressure may also contribute. Those explanations need more detailed data.
+
+The same release describes a more favorable pattern in a different group: AI-augmented professional services recorded volume growth of 72% and earnings growth of 22%. The release labels the latter simply as earnings; it should not be read as a 22% increase in hourly pay or pay per contract. These categories cannot be combined into a worker-level average. They do show why the headline's pressure on one kind of assignment should not become a claim that AI-related freelance work is uniformly deteriorating. [Upwork release](https://investors.upwork.com/news-releases/news-release-details/upworks-future-workforce-index-2026-how-ai-redefining-value-work).
+
+Upwork operates the marketplace it is analyzing. Its accompanying survey of 2,400 U.S. skilled workers, fielded in March–April 2026, is a separate source of attitudes and reported experience. Survey responses do not independently validate the platform's contract measures.
 
 Earlier peer-reviewed research found fewer postings for automation-prone writing and coding work, while the remaining work was more complex and offered higher pay. That study examines an early period after ChatGPT's introduction; it is historical evidence about adjustment, not a 2026 market reading. [Demirci, Hannane, and Zhu, Management Science](https://pubsonline.informs.org/doi/abs/10.1287/mnsc.2024.05420).
 
@@ -72,9 +79,9 @@ For a labor-market tracker, the corresponding task is to keep contracts, hourly 
 
 ## Source notes
 
-Research checked November 7, 2026.
+Research checked November 20, 2026.
 
 - **Upwork, July 14, 2026:** marketplace comparisons plus a March–April skilled-worker survey. The cited decline concerns category-level earnings per contract, not all freelancers' pay or total income. S17.
 - **Demirci, Hannane, and Zhu, January 24, 2025 online publication:** peer-reviewed platform study; publisher abstract reviewed. Early post-launch observations do not establish current contract earnings or individual worker income. Supplemental source S24.
 
-Bibliography and the access/update record: [original register](../../../references/2026-11-05-ai-market-series-sources.md) and [refresh supplement](../../../references/2026-11-07-ai-market-series-draft-refresh.md). All table figures are invented for arithmetic illustration. This article makes no earnings promise or paid-course recommendation.
+Bibliography and current checks: [original register](../../../references/2026-11-05-ai-market-series-sources.md), [November 7 supplement](../../../references/2026-11-07-ai-market-series-draft-refresh.md), and [November 20 refresh](../../../references/2026-11-20-seven-article-preparation.md). All table figures are invented for arithmetic illustration. This article makes no earnings promise or paid-course recommendation.

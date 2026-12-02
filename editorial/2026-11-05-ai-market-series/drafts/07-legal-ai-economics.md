@@ -4,7 +4,10 @@ description: "Legal AI raises a business question: how do faster tasks affect fe
 status: draft
 published: false
 drafted: 2026-11-07
-research_checked: 2026-11-07
+research_checked: 2026-11-20
+editorial_prepared: 2026-11-20
+editorial_status: publication_ready
+publication_authorization: pending
 cover_image: "../images/07-legal-ai-economics.webp"
 cover_alt: "A balanced scale and separate objects represent expertise, time, and the distribution of legal-service value."
 cover_caption: "AI-generated conceptual illustration; not actual data or a photographed deployment."
@@ -20,11 +23,13 @@ The headline describes drafting assistance. It should not be read as a claim tha
 
 ## The industry evidence is more complicated than disappearing hours
 
-Clio's October 26 research announcement reported higher revenue and billable hours in some comparisons of AI-tool adopters, alongside limited respondent-reported AI-related staffing reductions. Its projected billable share of the workday was 42% for 2026, compared with 39% in 2025. The projection and adopter associations are different kinds of evidence; neither is a randomized measure of AI's effect. [Clio's 2026 Legal Trends announcement](https://www.clio.com/about/press/2026-legal-trends-report/).
+Clio's October 26 research announcement associates use of its own AI products with higher revenue and billable hours in selected comparisons among its customers. Those operating-data comparisons are narrower than a comparison of all firms using any AI with all non-users. A separate survey finding was that most respondents reported no AI-related headcount change. Its projected billable share of the workday was 42% for 2026, compared with 39% in 2025. The projection and adopter associations are different kinds of evidence; neither is a randomized measure of AI's effect. [Clio's 2026 Legal Trends announcement](https://www.clio.com/about/press/2026-legal-trends-report/).
 
-Thomson Reuters' 2026 legal report provides the client-pressure side. In its survey, 71% of in-house legal professionals expected outside firms to change commercial models as AI use increased, while 28% of law firms reported changing pricing structures in response. These are different respondent groups and expectations, not verified fee reductions. [Thomson Reuters Institute](https://www.thomsonreuters.com/en/institute/future-of-professionals-2026/report-legal).
+Thomson Reuters' 2026 legal report provides the client-pressure side. In its survey, 71% of in-house legal professionals expected outside firms to change commercial models as AI use increased, while 28% of law firms reported changing pricing structures in response. The March–April survey included 736 law-firm respondents across 46 countries, including 421 in the United States, and 203 corporate-legal respondents globally. The percentages refer to different groups and different questions: an expectation of change on one side and a reported action on the other. They are not a measured gap in actual fees paid. [Thomson Reuters Institute](https://www.thomsonreuters.com/en/institute/future-of-professionals-2026/report-legal).
 
 Both publishers sell products into the legal market. Their findings are useful signals about their research populations, with commercial interests and methods attached. They do not establish that all firms have the same economics or that one billing model is inevitable.
+
+The apparent tension is central to the story. More billable work among selected customers is compatible with efficiency if firms use capacity to serve more demand or recover work previously left unbilled. It is also compatible with selection: firms that buy these tools may differ in management, growth, or investment before adoption. The announcement does not provide enough matching detail to resolve those explanations, so this article does not repeat its precise adopter revenue premium. Client pressure for pricing change can coexist with rising provider revenue; neither result proves who ultimately receives the savings.
 
 ## Follow one hypothetical assignment
 
@@ -68,9 +73,9 @@ The next persuasive legal AI case study should show the client's experience and 
 
 ## Source notes
 
-Research checked November 7, 2026.
+Research checked November 20, 2026.
 
-- **Clio, October 26, 2026:** first-party announcement combining surveys, operating data, and interpretation. The annual billable share is projected; adopter differences are associations. Underlying methods need full-report review before expanding the quantitative claims. S12.
+- **Clio, October 26, 2026:** *2026 Legal Trends Report* announcement; U.S. professional and consumer surveys, aggregated Clio customer operating data, and qualitative research are separate evidence streams. The annual billable share is projected; own-product adopter differences are associations. Full-report matching methods were not available in this review, so precise adopter premiums are omitted. S12.
 - **Thomson Reuters, 2026 legal report:** March–April fieldwork; law-firm and corporate-legal samples differ. Expectations and self-reported pricing changes do not establish client outcomes. S13.
 
-Full bibliography: [source register](../../../references/2026-11-05-ai-market-series-sources.md). The assignment and economic mechanisms are analytical illustrations. This article gives no legal advice or conclusion about billing ethics in any jurisdiction.
+Full bibliography and current checks: [original source register](../../../references/2026-11-05-ai-market-series-sources.md) and [November 20 refresh](../../../references/2026-11-20-seven-article-preparation.md). The assignment and economic mechanisms are analytical illustrations. This article gives no legal advice or conclusion about billing ethics in any jurisdiction.

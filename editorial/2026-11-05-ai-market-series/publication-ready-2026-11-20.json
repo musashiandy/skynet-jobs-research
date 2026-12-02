@@ -1,0 +1,111 @@
+{
+  "prepared": "2026-11-20",
+  "timezone": "America/New_York",
+  "purpose": "Prepared copy inventory; not a publication schedule or live-site catalog.",
+  "articles": [
+    {
+      "file": "editorial/2026-11-05-ai-market-series/drafts/04-ai-and-the-longer-workday.md",
+      "title": "AI promised time back. Why are some users working longer?",
+      "editorial_status": "publication_ready",
+      "published": false,
+      "publication_authorization": "pending",
+      "research_checked": "2026-11-20",
+      "sha256": "db734b753463762ebf9be3afc17f0b7b487dabc62bc6ddcb467eca8a6887f0b3",
+      "cover_file": "editorial/2026-11-05-ai-market-series/images/04-ai-and-the-longer-workday.webp",
+      "source_ids": [
+        "S19",
+        "S08",
+        "S25"
+      ]
+    },
+    {
+      "file": "editorial/2026-11-05-ai-market-series/drafts/05-coding-productivity-reset.md",
+      "title": "The AI coding productivity debate needs a reset",
+      "editorial_status": "publication_ready",
+      "published": false,
+      "publication_authorization": "pending",
+      "research_checked": "2026-11-20",
+      "sha256": "0fd0b1eb591d2f5c8f47f69418e4f05d900114a65676353f9609158e3dce690f",
+      "cover_file": "editorial/2026-11-05-ai-market-series/images/05-coding-productivity-reset.webp",
+      "source_ids": [
+        "S07",
+        "S08",
+        "S26",
+        "S28"
+      ]
+    },
+    {
+      "file": "editorial/2026-11-05-ai-market-series/drafts/06-healthcare-paperwork.md",
+      "title": "In healthcare, the AI story to watch is the paperwork",
+      "editorial_status": "publication_ready",
+      "published": false,
+      "publication_authorization": "pending",
+      "research_checked": "2026-11-20",
+      "sha256": "50f3e1d9d3d1d1aa916f81a2bc81552ac4b1be4affb0198a0a5740c13d1a3939",
+      "cover_file": "editorial/2026-11-05-ai-market-series/images/06-healthcare-paperwork.webp",
+      "source_ids": [
+        "S09",
+        "S10",
+        "S11",
+        "S22"
+      ]
+    },
+    {
+      "file": "editorial/2026-11-05-ai-market-series/drafts/07-legal-ai-economics.md",
+      "title": "AI can write the brief. Who gets the savings?",
+      "editorial_status": "publication_ready",
+      "published": false,
+      "publication_authorization": "pending",
+      "research_checked": "2026-11-20",
+      "sha256": "ef32ed2e81eab4ef1f753a7a9715d1555b4c21c69c8ffe9f8effa80c6b9e4124",
+      "cover_file": "editorial/2026-11-05-ai-market-series/images/07-legal-ai-economics.webp",
+      "source_ids": [
+        "S12",
+        "S13"
+      ]
+    },
+    {
+      "file": "editorial/2026-11-05-ai-market-series/drafts/08-robots-beyond-the-demo.md",
+      "title": "Look past the humanoid demo: where robots are being bought",
+      "editorial_status": "publication_ready",
+      "published": false,
+      "publication_authorization": "pending",
+      "research_checked": "2026-11-20",
+      "sha256": "ad2cc1ea24a2c342027fb89e7e49decb397948078aa47a3651111237e939ee7e",
+      "cover_file": "editorial/2026-11-05-ai-market-series/images/08-robots-beyond-the-demo.webp",
+      "source_ids": [
+        "S15",
+        "S16"
+      ]
+    },
+    {
+      "file": "editorial/2026-11-05-ai-market-series/drafts/09-freelance-volume-and-value.md",
+      "title": "The freelance AI boom can mean more work for less per contract",
+      "editorial_status": "publication_ready",
+      "published": false,
+      "publication_authorization": "pending",
+      "research_checked": "2026-11-20",
+      "sha256": "1131978aba9652ee7874c8bcbc732f517771f1541f1450158d920632ab7c600a",
+      "cover_file": "editorial/2026-11-05-ai-market-series/images/09-freelance-volume-and-value.webp",
+      "source_ids": [
+        "S17",
+        "S24"
+      ]
+    },
+    {
+      "file": "editorial/2026-11-05-ai-market-series/drafts/10-beyond-just-reskill.md",
+      "title": "“Just reskill” is not a career-transition plan",
+      "editorial_status": "publication_ready",
+      "published": false,
+      "publication_authorization": "pending",
+      "research_checked": "2026-11-20",
+      "sha256": "ea2a5bbaaa5c8837f3264f8777b720a6c623824ebc28dfc2d309e9ddf2ec587b",
+      "cover_file": "editorial/2026-11-05-ai-market-series/images/10-beyond-just-reskill.webp",
+      "source_ids": [
+        "S20",
+        "S06",
+        "S27"
+      ]
+    }
+  ]
+}

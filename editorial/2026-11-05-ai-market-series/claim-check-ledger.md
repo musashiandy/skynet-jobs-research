@@ -56,3 +56,19 @@ Original brief research cutoff: November 5, 2026; full-draft refresh: November 7
 Only short original summaries and links are stored. No source reports, proprietary data, copied charts, invented interviews, or live-site changes are included. Most proposed visuals are conceptual; numerical graphics still require verified source data and permissions review where applicable.
 
 Editorial review should record the final article version, review date, reviewer, source versions, verified numerical claims, and any unresolved limitations. Publication and tracker changes are separate actions. See [the series index](README.md) and [repository methodology](../../METHODOLOGY.md).
+
+## November 20: publication preparation of articles 04–10
+
+The [dated source review](../../references/2026-11-20-seven-article-preparation.md) records exact artifacts, current access and limits. S25–S28 are additions, not renumberings of the original sources.
+
+| Article | Material check or correction | Publication boundary |
+| --- | --- | --- |
+| 04 Working time | Added randomized access evidence of reduced email and after-hours application activity; pinned paper v4 | User effect differs from license-offer effect; neither email time nor observed span is total continuous work |
+| 05 Coding | Added positive corporate experimental evidence and November 20 METR capability update | 2022–2023 autocomplete experiment is not current agent productivity; capabilities are not team delivery |
+| 06 Healthcare | Inspected UCLA Methods; added exclusion of vendor-platform editing beside 9.5% result | No equal reduction in total documentation effort; abstract-only limits retained for two other studies |
+| 07 Legal | Own-product/customer cohort and separate survey denominators specified; unsupported precise adopter premium omitted | Projected 42% is not a completed annual result; associations and expectations are not fee savings |
+| 08 Robotics | Checked 2025 stock, flow, logistics growth, full-size definition and China/Japan divergence | No robot-to-worker conversion or claim that commercial intent establishes autonomous productive use |
+| 09 Freelance | Added positive professional-services category; preserved unspecified earnings denominator | Volume/earnings/pay per contract/hourly income stay distinct; all project table amounts hypothetical |
+| 10 Reskilling | Added randomized Year Up case with confirmatory follow-up quarters; repaired link to published hiring article | Historical supported program does not validate the planning scorecard or predict an individual return |
+
+Preparation status is recorded in draft metadata. No seven-article release occurred as part of this work.

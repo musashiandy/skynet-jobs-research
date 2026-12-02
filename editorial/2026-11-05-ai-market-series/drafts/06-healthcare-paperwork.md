@@ -4,7 +4,10 @@ description: "Ambient documentation offers a concrete view of how AI changes cli
 status: draft
 published: false
 drafted: 2026-11-07
-research_checked: 2026-11-07
+research_checked: 2026-11-20
+editorial_prepared: 2026-11-20
+editorial_status: publication_ready
+publication_authorization: pending
 cover_image: "../images/06-healthcare-paperwork.webp"
 cover_alt: "Blank paperwork becomes a cyan ribbon beside two empty consultation chairs."
 cover_caption: "AI-generated conceptual illustration; not actual data or a photographed deployment."
@@ -28,13 +31,13 @@ This is why a healthcare productivity story should follow the accepted record, t
 
 ## The studies describe specific improvements
 
-A UCLA randomized trial published in November 2025 studied 238 outpatient physicians during November 2024–January 2025. Nabla reduced time-in-note versus control; DAX did not show a significant reduction on that outcome. The study also reported occasional inaccuracies. The findings concern specific products, clinicians, and an earlier field period. [Lukac and colleagues, NEJM AI](https://doi.org/10.1056/AIoa2501000).
+A UCLA randomized trial published in November 2025 studied 238 outpatient physicians during November 2024–January 2025. Nabla reduced measured time-in-note by 9.5% versus control; DAX did not show a statistically significant reduction on that outcome. Crucially, the electronic-health-record measure excluded time spent editing the AI draft within the vendor platform. A reduction in this measure is therefore not a demonstrated reduction of the same size in total documentation effort. The study also reported occasional inaccuracies. These findings concern specific products, clinicians, and an earlier field period. [Lukac and colleagues, *Ambient AI Scribes in Clinical Practice: A Randomized Trial*, NEJM AI, accessible manuscript](https://pmc.ncbi.nlm.nih.gov/articles/PMC12768499/).
 
-A Duke crossover trial published in the May 2026 issue of JAMIA compared two products in 160 clinicians, with survey responses analyzed from 136. Satisfaction and documentation outcomes differed between products. That comparison does not establish the effect of every scribe relative to no AI. [Chowdhury and colleagues](https://pubmed.ncbi.nlm.nih.gov/41729180/).
+A Duke crossover trial published in the May 2026 issue of JAMIA compared two products in 160 clinicians, with survey responses analyzed from 136. Satisfaction and documentation outcomes differed between products. That comparison does not establish the effect of every scribe relative to no AI. [Chowdhury and colleagues, Duke publication record](https://scholars.duke.edu/publication/1706148).
 
 Patient experience supplies another perspective. An October 2026 qualitative study interviewed 20 patients and identified perceived communication benefits and factors affecting comfort. It cannot establish a population-wide satisfaction rate or validate clinical safety. [Nguyen and colleagues](https://pubmed.ncbi.nlm.nih.gov/42897388/).
 
-Taken together, these are reasons to evaluate the workflow carefully. They are not a workforce replacement estimate, and they do not justify treating all documentation systems as interchangeable.
+The positive patient accounts matter: documentation relief may be valuable even without additional appointments or a shorter day. But that is a different benefit from measured labor savings, and a small interview study cannot establish how often patients experience it. The mixed product results are an equally important check on treating every documentation system as interchangeable.
 
 ## Capacity is a choice about what happens next
 
@@ -68,11 +71,11 @@ The question worth asking is what happens when the clinician returns their atten
 
 ## Source notes
 
-Research checked November 7, 2026, against the November 5 source packet and available records.
+Research checked November 20, 2026. The UCLA manuscript was reviewed directly; the Duke and patient studies support only the abstract-level claims used here.
 
-- **Lukac et al., NEJM AI, November 26, 2025:** randomized trial; single institution and earlier product versions. Indexed manuscript material informed the original research; direct publisher access was unavailable during the refresh. S09.
-- **Chowdhury et al., JAMIA, May 1, 2026 issue:** abstract-level product comparison; direct refresh access was incomplete. Field dates are not asserted. S10.
+- **Lukac et al., NEJM AI, November 26, 2025:** randomized trial; single institution and earlier product versions. The accessible PMC manuscript was reviewed, including the Methods exclusion of vendor-platform editing time. S09.
+- **Chowdhury et al., JAMIA, May 1, 2026 issue:** *Comparing ambient scribes: a randomized crossover clinical trial addressing ambient scribe technologies’ impact on physician burnout*; primary institutional abstract reviewed. Product comparison, not a no-AI comparison. Field dates are not asserted. S10.
 - **Nguyen et al., JGIM, October 19, 2026:** qualitative patient study; abstract-level claims only. S11.
 - **BLS, November 6, 2026:** industry employment context, not documentation-role or AI-attributable outcomes. S22.
 
-Bibliography and access limitations: [source register](../../../references/2026-11-05-ai-market-series-sources.md) and [refresh supplement](../../../references/2026-11-07-ai-market-series-draft-refresh.md). This is workforce analysis, not medical guidance, a safety endorsement, or a product recommendation.
+Bibliography and current access record: [original source register](../../../references/2026-11-05-ai-market-series-sources.md) and [November 20 refresh](../../../references/2026-11-20-seven-article-preparation.md). This is workforce analysis, not medical guidance, a safety endorsement, or a product recommendation.

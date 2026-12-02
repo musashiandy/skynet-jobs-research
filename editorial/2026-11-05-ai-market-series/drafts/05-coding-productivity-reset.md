@@ -4,7 +4,10 @@ description: "How to distinguish code generation, task speed, team delivery, and
 status: draft
 published: false
 drafted: 2026-11-07
-research_checked: 2026-11-07
+research_checked: 2026-11-20
+editorial_prepared: 2026-11-20
+editorial_status: publication_ready
+publication_authorization: pending
 cover_image: "../images/05-coding-productivity-reset.webp"
 cover_alt: "Abstract cyan modules pass through an inspection gate toward an assembled amber structure."
 cover_caption: "AI-generated conceptual illustration; not actual data or a photographed deployment."
@@ -12,7 +15,7 @@ cover_caption: "AI-generated conceptual illustration; not actual data or a photo
 
 # The AI coding productivity debate needs a reset
 
-A coding agent produces a change in minutes. The engineer reviews it, asks for a revision, runs tests, and explains the tradeoff to another team. Somewhere in that sequence is a productivity gain worth measuring. The amount of code produced will not tell us how large it is.
+A coding agent produces a change in minutes. The engineer reviews it, asks for a revision, runs tests, and explains the tradeoff to another team. The sequence may deliver a productivity gain, or consume more effort than it saves. Code volume alone will not tell us whether the whole process improved.
 
 Software is a useful place to study AI's economic impact because the distinction between generating output and delivering value becomes concrete. A patch can be quick to create and expensive to maintain. A small change can resolve an important business problem. A large one can create work without solving it.
 
@@ -25,6 +28,20 @@ METR's original experiment found experienced open-source developers took 19% lon
 There are two easy ways to misuse that history. One is to carry the initial result forward as a verdict on every current tool and team. The other is to dismiss a properly bounded earlier experiment because technology subsequently changed. A result can remain informative about its setting while becoming insufficient for a new decision.
 
 The harder, more useful task is to identify what the new decision requires. A team maintaining a mature codebase, a developer building a prototype, and a researcher writing disposable analysis scripts may have different acceptance criteria and different opportunities for assistance.
+
+## There is measured evidence of gains, too
+
+Kevin Zheyuan Cui and colleagues analyzed randomized access to GitHub Copilot at Microsoft, Accenture, and an unnamed Fortune 100 company. Their June 2025 author manuscript pools an analysis sample of 4,867 developers and estimates a roughly 26% increase in completed tasks for developers induced to use the assistant by access. The underlying experiments ran in 2022–2023 and studied an earlier code-completion tool. [*The Effects of Generative AI on High-Skilled Work: Evidence from Three Field Experiments with Software Developers*](https://www.mertdemirer.com/Papers/Demirer_AI_productivity.pdf).
+
+That is substantive evidence of a benefit, with qualifications. The individual experiments were noisy; the preferred pooled user-effect estimate has a standard error of about 10 percentage points. It is not the average effect of offering every developer a license. Completed pull requests are a useful delivery measure, but do not capture all long-term maintenance costs or business value. Two authors were Microsoft employees, and participating companies supplied the data.
+
+The result and METR's slowdown are not measurements of the same intervention. They involve different developers, tasks, tools, periods, and outcomes. The corporate experiments make it unreasonable to treat AI assistance as generally useless; the mature-repository experiment makes it unreasonable to assume gains transfer automatically. A buyer needs to know which setting resembles their own.
+
+## New capability is a reason to retest
+
+METR's November 20, 2026 capability update adds a timely complication. It reports rapid progress on its AI research-and-development evaluations while finding weaker performance on some judgment-heavy tasks. These are model evaluations, not randomized workplace productivity estimates. They justify revisiting assumptions about what tools can do; they do not supply a multiplier for a software team's delivery. [METR capability update](https://metr.org/blog/2026-11-20-q4-2026-capability-update/).
+
+A current evaluation therefore needs both recent tools and a meaningful acceptance standard. Repeating an old stopwatch exercise with a newer model may update task speed while still missing the production consequences that matter.
 
 ## When adoption changes who enters the experiment
 
@@ -66,9 +83,11 @@ The next useful coding productivity claim should tell us which work improved, fo
 
 ## Source notes
 
-Research checked November 7, 2026.
+Research checked November 20, 2026.
 
 - **METR, February 24, 2026:** original result and follow-up design limitations; the latter does not establish a reliable universal early-2026 effect. S07.
 - **METR, May 11, 2026:** self-report survey from a convenience sample; perceived value and speed differ from observed delivery outcomes. S08.
+- **Cui et al., June 2025 author manuscript:** three corporate randomized experiments conducted in 2022–2023; preferred pooled effect for induced users, with substantial uncertainty. This article cites the inspected manuscript version rather than assuming it is identical to a later journal version. S26.
+- **METR, November 20, 2026, *AI R&D-relevant model capabilities are improving rapidly and are getting harder to measure*:** capability evaluations with task and scoring limitations; not workplace delivery or employment effects. S28.
 
-Full bibliography: [source register](../../../references/2026-11-05-ai-market-series-sources.md). The agent workflow and evaluation framework are illustrative analysis. No benchmark score, developer survey, or experimental estimate is converted here into an employment forecast.
+Full bibliography and current checks: [original source register](../../../references/2026-11-05-ai-market-series-sources.md) and [November 20 refresh](../../../references/2026-11-20-seven-article-preparation.md). The agent workflow and evaluation framework are illustrative analysis. No benchmark score, developer survey, or experimental estimate is converted here into an employment forecast.

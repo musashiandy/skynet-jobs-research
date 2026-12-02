@@ -1,8 +1,8 @@
 # Ten full article drafts
 
-Drafted and research refreshed **November 7, 2026, America/New_York**. Current status: **article 01 published November 18; articles 02–03 released November 20 with November 19/20 article dates; seven complete drafts remain unpublished, editorial review pending**.
+Originally drafted **November 7, 2026**; articles **04–10 edited and research checked November 20, 2026, America/New_York**. Current status: **article 01 published November 18; articles 02–03 released November 20 with November 19/20 article dates; seven articles prepared for publication November 20 and still unpublished**.
 
-Each article contains a complete narrative, practical implications for readers, inline source links, and source notes. Most are approximately 1,000 words including notes. The original [November 5 briefs](../README.md) remain available as the planning record.
+Each article contains a complete narrative, practical implications for readers, inline source links, and source notes. Prepared articles are approximately 1,100–1,450 words including metadata and source notes. The original [November 5 briefs](../README.md) remain available as the planning record.
 
 ## Read on the local website
 
@@ -25,10 +25,13 @@ With the sibling `future-job-insights` app running in Vite development mode, ope
 
 - [Original source register, S01–S21](../../../references/2026-11-05-ai-market-series-sources.md).
 - [November 7 refresh, S22–S24 and source replacement](../../../references/2026-11-07-ai-market-series-draft-refresh.md).
+- [November 20 source refresh, S25–S28 and retained-claim review](../../../references/2026-11-20-seven-article-preparation.md).
+- [Preparation and quality record](../../../data-notes/2026-11-20-seven-article-preparation.md).
+- [Machine-readable release manifest](../publication-ready-2026-11-20.json), including content checksums and unpublished status.
 - [Claim-check ledger](../claim-check-ledger.md).
 - [Editorial review notes](../draft-review-notes.md).
 
-The refresh adds the November 6 BLS release and November 5 Challenger report. Article 09 replaces a preprint with peer-reviewed historical platform research after a source-timing issue was identified. Access limitations on healthcare trial records remain documented; no additional unsupported detail was added.
+The refresh adds the November 6 BLS release and November 5 Challenger report. Article 09 replaces a preprint with peer-reviewed historical platform research after a source-timing issue was identified. The November 20 pass adds measured counterevidence for working time and coding, a supported training example, category balance for freelance, tighter legal comparisons, regional robotics context, and the healthcare measurement caveat. Current source access is documented in the new refresh; the earlier access notes remain historical.
 
 ## Cover illustrations
 
@@ -38,8 +41,12 @@ Each draft now includes a distinct AI-generated cover, added November 9, 2026, w
 
 The YAML fields are local editorial metadata, not a claim about an application's CMS schema. Article 01 now records `status: published`, `published: true`, its November 18 publication date and canonical URL. Articles 02 and 03 now record `status: published`, their requested article dates, `released_at: 2026-11-20`, and canonical URLs. The other seven retain `status: draft` and `published: false`. These files are not wired to the public website, and their presence in this repository does not publish them.
 
-The project owner authorized article 01 for publication on November 18; sources were rechecked that day ([evidence](https://github.com/babbabooieq/skynet-jobs-research/blob/main/data-notes/2026-11-18-ai-jobs-numbers.md)). Review the remaining articles for voice, argument, source interpretation, and any desired expansion. A named editor should record approval and refresh dates before using the site's separate publishing workflow. Reader-facing source notes accompany the prose; the audit registers can remain in this research repository.
+The project owner authorized article 01 for publication on November 18; sources were rechecked that day ([evidence](https://github.com/babbabooieq/skynet-jobs-research/blob/main/data-notes/2026-11-18-ai-jobs-numbers.md)). Articles 04–10 now have `editorial_status: publication_ready` and a November 20 research check. This records the completed preparation pass. Owner publication authorization, release dates, and deployment are separate; none has been assigned to these seven. The local reader preserves their source links and horizontally scrollable tables. Use the site's separate publishing workflow when publication is authorized. Reader-facing source notes accompany the prose; the audit registers can remain in this research repository.
 
 The articles contain no invented interviews or reported visits. Examples are illustrative, and the numerical freelance table is explicitly hypothetical. No author biography, byline, original fieldwork, or publication date has been invented.
 
 Articles 02 and 03 were explicitly approved for publication by the owner on November 20. Sources were rechecked that day; see the [publication evidence](../../../data-notes/2026-11-20-hiring-and-banking-publication.md). Deployment verification is recorded separately from the requested article dates.
+
+## November 20 preparation result
+
+All seven remaining articles are prepared for publication as research-based analysis. Priority preparation covered robotics, reskilling, freelance and working time, followed by coding, healthcare and legal. No interviews or independent field reporting are claimed. The [quality record](../../../data-notes/2026-11-20-seven-article-preparation.md) maps the editorial requirements to the finished copy. Publication timing remains the owner’s decision.

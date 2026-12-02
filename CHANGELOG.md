@@ -2,6 +2,8 @@
 
 ## 2026-11-20
 
+- Edited and prepared the seven remaining articles (04–10), refreshed retained claims, added sources S25–S28 and engaged counterevidence, corrected healthcare measurement scope, narrowed legal claims, and documented current source access. Added a preparation audit and content-checksum manifest. All seven remain unpublished; no release dates or publication authorization were invented.
+
 - Published and verified live the owner-authorized release of articles 02 and 03, dated November 19 and November 20 respectively, with both actually released November 20. Rechecked primary sources, preserved causal and counting limits, and reused the approved conceptual covers.
 - Added a dated evidence/publication record and aligned draft/cover indexes. Seven drafts remain unpublished. No workforce metrics or exposure scores changed. Deployment verification is recorded separately in the publication record.
 

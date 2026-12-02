@@ -1,6 +1,8 @@
 # Editorial review notes for the full drafts
 
-Prepared: November 7, 2026. Status: editorial review pending. [Read the articles](drafts/README.md).
+Original review: November 7, 2026. Historical status at that date: editorial review pending.
+
+**November 20 update:** articles 04–10 have completed editorial preparation and a source refresh; they remain unpublished. The [current quality record](../../data-notes/2026-11-20-seven-article-preparation.md) and [source supplement](../../references/2026-11-20-seven-article-preparation.md) supersede the pending preparation and access follow-ups below for retained claims. The earlier record is preserved. [Read the articles](drafts/README.md).
 
 ## What was completed
 
