@@ -1,7 +1,7 @@
 {
   "created": "2026-11-09",
   "method": "Built-in image_gen tool",
-  "status": "cover 01 published 2026-11-18; covers 02–03 released 2026-11-20; seven unpublished",
+  "status": "covers 01–03 previously published; cover 08 released 2026-12-01 with article date 2026-11-27; six covers scheduled, not yet published",
   "encoding": "WebP quality 85; original generated dimensions and visual content preserved",
   "assets": [
     {
@@ -42,7 +42,8 @@
       "height": 941,
       "bytes": 131944,
       "sha256": "7f002120c3a40ec8f3d8d01a7897b7b32ca61c97035086f511f72455cfde597e",
-      "generator_output": "exec-6c43405c-3142-44fa-adb8-4259805cb47f.png"
+      "generator_output": "exec-6c43405c-3142-44fa-adb8-4259805cb47f.png",
+      "scheduled_for": "2026-12-18"
     },
     {
       "file": "05-coding-productivity-reset.webp",
@@ -50,7 +51,8 @@
       "height": 941,
       "bytes": 129012,
       "sha256": "47cb0b1eb4d8cee539fa3b8488701d9d93a7cecb2284c925a71e268a0d316e6e",
-      "generator_output": "exec-c0f13260-ed0a-4220-ab37-b4e005bac2f1.png"
+      "generator_output": "exec-c0f13260-ed0a-4220-ab37-b4e005bac2f1.png",
+      "scheduled_for": "2026-12-25"
     },
     {
       "file": "06-healthcare-paperwork.webp",
@@ -58,7 +60,8 @@
       "height": 941,
       "bytes": 124770,
       "sha256": "05fcd102938b75d8a833a40de2e4839425d876fd2a0eab29f809aad763954c85",
-      "generator_output": "exec-9a67488b-0355-44ac-90be-f427e16c75b3.png"
+      "generator_output": "exec-9a67488b-0355-44ac-90be-f427e16c75b3.png",
+      "scheduled_for": "2027-01-01"
     },
     {
       "file": "07-legal-ai-economics.webp",
@@ -66,7 +69,8 @@
       "height": 941,
       "bytes": 121552,
       "sha256": "2e0fb2e0129c0a351dd6e21a526383d7cc3dc9de8ef15073b4b49c1f3246198d",
-      "generator_output": "exec-36578529-a14b-4332-9e89-53072f5be912.png"
+      "generator_output": "exec-36578529-a14b-4332-9e89-53072f5be912.png",
+      "scheduled_for": "2027-01-08"
     },
     {
       "file": "08-robots-beyond-the-demo.webp",
@@ -74,7 +78,10 @@
       "height": 941,
       "bytes": 153078,
       "sha256": "7d675346a0ce626bed2849dcfaef37dc3d9e91d8e2d305e6a4ac4c449e58fd0e",
-      "generator_output": "exec-b46ee38a-8bc8-43f0-9ffc-63501b6eef93.png"
+      "generator_output": "exec-b46ee38a-8bc8-43f0-9ffc-63501b6eef93.png",
+      "published_at": "2026-11-27",
+      "released_at": "2026-12-01",
+      "publication_url": "https://jobs.skynetproxy.com/analysis/robots-beyond-the-humanoid-demo"
     },
     {
       "file": "09-freelance-volume-and-value.webp",
@@ -82,7 +89,8 @@
       "height": 941,
       "bytes": 197252,
       "sha256": "d60dae86f20aec46816243819c129c36428178ad78d51bd4aae10340f831b085",
-      "generator_output": "exec-f2a7f1fe-56f6-466e-8701-bfd962ae2f1d.png"
+      "generator_output": "exec-f2a7f1fe-56f6-466e-8701-bfd962ae2f1d.png",
+      "scheduled_for": "2026-12-11"
     },
     {
       "file": "10-beyond-just-reskill.webp",
@@ -90,7 +98,8 @@
       "height": 941,
       "bytes": 228108,
       "sha256": "a5c86de4514d4d61edbd2af8edac92ce480c5c623ae631b94a7e9dd7230d82e9",
-      "generator_output": "exec-550ef109-3294-44fe-8e80-2f8722625120.png"
+      "generator_output": "exec-550ef109-3294-44fe-8e80-2f8722625120.png",
+      "scheduled_for": "2026-12-04"
     }
   ]
 }

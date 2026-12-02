@@ -2,6 +2,8 @@
 
 > Historical preparation status below. Superseded for publication authorization and timing by the [December 1 weekly release plan](../../data-notes/2026-12-01-weekly-article-release.md). The November 20 preparation manifest preserves its original hashes.
 
+Current availability, December 1: robotics is [published](https://jobs.skynetproxy.com/analysis/robots-beyond-the-humanoid-demo) (article date November 27, actual release December 1). Six more installments are scheduled December 4–January 8; see the release plan above.
+
 Original brief research cutoff and access date: **November 5, 2026, America/New_York**. Ten full article drafts were completed and research refreshed **November 7, 2026**. Current status: **article 01 published November 18; articles 02–03 released November 20 with November 19/20 article dates; seven articles prepared November 20 and unpublished**.
 
 **[Read the ten full article drafts](drafts/README.md).** Each has a complete narrative, inline citations, and source notes. The files below preserve the original briefs and outlines.

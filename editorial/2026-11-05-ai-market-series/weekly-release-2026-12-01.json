@@ -8,50 +8,68 @@
       "source_file": "editorial/2026-11-05-ai-market-series/drafts/08-robots-beyond-the-demo.md",
       "scheduled_for": "2026-11-27",
       "url": "https://jobs.skynetproxy.com/analysis/robots-beyond-the-humanoid-demo",
-      "sha256": "fa8a534da1d286ace1fea910dda2838d459107393681f2230624f86c4d43a8e3",
-      "status": "authorized_for_release"
+      "sha256": "919d581971ea8809a219e0dfcb44ccd9ea7ffb47dbcb7491e77dba9c57852da0",
+      "status": "published",
+      "application_payload_sha256": "9d6fc4f94c358cb6309f84560ce081c343ae82320d86ed75a704ce9ce0746958",
+      "cover_sha256": "7d675346a0ce626bed2849dcfaef37dc3d9e91d8e2d305e6a4ac4c449e58fd0e",
+      "released_at": "2026-12-01",
+      "verified_at_utc": "2026-12-02T00:53:11.236872+00:00"
     },
     {
       "source_file": "editorial/2026-11-05-ai-market-series/drafts/10-beyond-just-reskill.md",
       "scheduled_for": "2026-12-04",
       "url": "https://jobs.skynetproxy.com/analysis/beyond-just-reskill-career-transition-plan",
       "sha256": "811234abeca569a02c9dccb9f31f88734a2f763c232d1c769f53e2de648c0f44",
-      "status": "scheduled"
+      "status": "scheduled",
+      "application_payload_sha256": "c9aa7c98bbacb5d086c6f4d58cfe7843e6235c8f3286c9a170463070b892ffd0",
+      "cover_sha256": "a5c86de4514d4d61edbd2af8edac92ce480c5c623ae631b94a7e9dd7230d82e9"
     },
     {
       "source_file": "editorial/2026-11-05-ai-market-series/drafts/09-freelance-volume-and-value.md",
       "scheduled_for": "2026-12-11",
       "url": "https://jobs.skynetproxy.com/analysis/freelance-ai-work-volume-and-contract-value",
       "sha256": "0c7b3ae92caa89d3f40ca42a6a7dc385121b0e9a8ff16498eb44a41f2146cc94",
-      "status": "scheduled"
+      "status": "scheduled",
+      "application_payload_sha256": "ecee54d11f2c65b4818e287c2db2ccc143410e241273228423d412cfd7c469f2",
+      "cover_sha256": "d60dae86f20aec46816243819c129c36428178ad78d51bd4aae10340f831b085"
     },
     {
       "source_file": "editorial/2026-11-05-ai-market-series/drafts/04-ai-and-the-longer-workday.md",
       "scheduled_for": "2026-12-18",
       "url": "https://jobs.skynetproxy.com/analysis/ai-time-savings-longer-workdays",
       "sha256": "d03304c00456758e0bc4471b9a086e201b1b07bd063f9efa653da99980de9860",
-      "status": "scheduled"
+      "status": "scheduled",
+      "application_payload_sha256": "e9872428103a7c510a0b075d0e2d5f870e560060025434dac70ab94bc36cd76c",
+      "cover_sha256": "7f002120c3a40ec8f3d8d01a7897b7b32ca61c97035086f511f72455cfde597e"
     },
     {
       "source_file": "editorial/2026-11-05-ai-market-series/drafts/05-coding-productivity-reset.md",
       "scheduled_for": "2026-12-25",
       "url": "https://jobs.skynetproxy.com/analysis/ai-coding-productivity-debate-reset",
       "sha256": "d6cc7455555f31054369bdfc4674f1527aaa0bfb31c0a1b0f1c792b7e5f844ec",
-      "status": "scheduled"
+      "status": "scheduled",
+      "application_payload_sha256": "da693ced12827770bd52bf359746e2c4f27165d8d239b54516edd6bcb70de928",
+      "cover_sha256": "47cb0b1eb4d8cee539fa3b8488701d9d93a7cecb2284c925a71e268a0d316e6e"
     },
     {
       "source_file": "editorial/2026-11-05-ai-market-series/drafts/06-healthcare-paperwork.md",
       "scheduled_for": "2027-01-01",
       "url": "https://jobs.skynetproxy.com/analysis/healthcare-ai-paperwork-and-capacity",
       "sha256": "72dd8be3c36b8e75128f8906c0dc82b9e660166a31e690f71d5c594b254e8b62",
-      "status": "scheduled"
+      "status": "scheduled",
+      "application_payload_sha256": "653bc289d845eb37e469c34de3925385858e522b151f63f817670cb6dcf8ed5a",
+      "cover_sha256": "05fcd102938b75d8a833a40de2e4839425d876fd2a0eab29f809aad763954c85"
     },
     {
       "source_file": "editorial/2026-11-05-ai-market-series/drafts/07-legal-ai-economics.md",
       "scheduled_for": "2027-01-08",
       "url": "https://jobs.skynetproxy.com/analysis/legal-ai-who-gets-the-savings",
       "sha256": "e7f5cd0de93dc471c4c538380f5e3da06a6560fb62251e1cf7627c6cb68d2a64",
-      "status": "scheduled"
+      "status": "scheduled",
+      "application_payload_sha256": "8d3c487ea4532138fdd05944490d57de597cbb514dc51cc6ad145b7c845b6070",
+      "cover_sha256": "2e0fb2e0129c0a351dd6e21a526383d7cc3dc9de8ef15073b4b49c1f3246198d"
     }
-  ]
+  ],
+  "status_recorded_at": "2026-12-01",
+  "deployment_verification": "https://github.com/babbabooieq/future-job-insights/actions/runs/46782317985"
 }

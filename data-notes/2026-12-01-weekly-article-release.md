@@ -4,11 +4,11 @@
 
 The owner authorized one article per week starting one week after the latest published article (November 20). On December 1, after the date arithmetic was explained, the owner selected: publish the November 27 installment now and schedule the other six weekly. The approved editorial sequence is robotics, reskilling, freelance, working time, coding, healthcare, legal.
 
-Article dates and actual releases are separate. Robotics is assigned November 27 and its actual release is December 1, subject to deployment verification below. Subsequent installments are scheduled for Fridays at 12:05 p.m. America/New_York, December 4–January 8. No earlier deployment or source check is claimed by the backdated article date.
+Article dates and actual releases are separate. Robotics is assigned November 27 and was actually released and verified December 1. Subsequent installments are scheduled for Fridays at 12:05 p.m. America/New_York, December 4–January 8. No earlier deployment or source check is claimed by the backdated article date.
 
 | Article | Article date | Status at preparation |
 | --- | --- | --- |
-| [Look past the humanoid demo: where robots are being bought](https://jobs.skynetproxy.com/analysis/robots-beyond-the-humanoid-demo) | 2026-11-27 | Release pending |
+| [Look past the humanoid demo: where robots are being bought](https://jobs.skynetproxy.com/analysis/robots-beyond-the-humanoid-demo) | 2026-11-27 | Published December 1; verified live |
 | [“Just reskill” is not a career-transition plan](https://jobs.skynetproxy.com/analysis/beyond-just-reskill-career-transition-plan) | 2026-12-04 | Scheduled; not yet published |
 | [The freelance AI boom can mean more work for less per contract](https://jobs.skynetproxy.com/analysis/freelance-ai-work-volume-and-contract-value) | 2026-12-11 | Scheduled; not yet published |
 | [AI promised time back. Why are some users working longer?](https://jobs.skynetproxy.com/analysis/ai-time-savings-longer-workdays) | 2026-12-18 | Scheduled; not yet published |
@@ -37,4 +37,15 @@ All seven covers retain their existing bytes, alt text and AI-generated illustra
 
 ## Deployment verification
 
-Pending. Publication is not established by this evidence commit alone. The robotics deployment run and direct HTTPS checks will be recorded after success. The six future installments remain scheduled, not verified live.
+**Robotics published and verified live December 1, 2026.** Application revision `fbf1afda3e9bdd4700efe60becf570a42729768a` deployed successfully in [GitHub Actions](https://github.com/babbabooieq/future-job-insights/actions/runs/46782317985). Direct HTTPS verification completed **2026-12-01 19:53:11 EST** (2026-12-02T00:53:11.236872+00:00).
+
+- Article HTTP 200; all 34 prose/headings/source-note segments checked against approved copy, together with every source link, canonical, November 27 Article datePublished, December 1 dateModified, a single cover, alt text and AI-illustration disclosure.
+- Cover HTTP 200; approved WebP SHA-256 matched exactly.
+- Homepage, Analysis, career brief, RSS, sitemap and both AI discovery guides returned HTTP 200 and include robotics. RSS has 17 analysis items, the November 27 item date and December 1 recorded feed-change date; sitemap lastmod is December 1.
+- All six future article URLs and all six future covers returned HTTP 404. Their titles and slugs are absent from current discovery/feed pages and the fetched entry assets.
+- Local and deployed gates passed lint, all 133 tests and build. Local TypeScript passed with zero errors; artifact inspection confirmed six future payloads/covers and the development-only reader excluded from production.
+- The deployment workflow is active and includes the Friday trigger and bounded release-window job. Actual future release receipts are those subsequent GitHub Actions runs; this record does not claim six deployments in advance.
+
+The workstation resolver was unavailable; fresh public DNS confirmed the CDN alias. Requests preserved the canonical HTTPS host, TLS SNI and normal certificate validation. No certificate bypass was used.
+
+This is an as-of-December-1 authorization/publication record, not a live CMS status API. The six future research-file flags remain an explicit scheduled snapshot until their release receipts are reconciled; the production date-gated catalog and deployment receipts establish actual availability.

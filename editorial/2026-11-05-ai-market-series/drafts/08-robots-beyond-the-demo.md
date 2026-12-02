@@ -1,12 +1,15 @@
 ---
 title: "Look past the humanoid demo: where robots are being bought"
 description: "Commercial robotics data offer a clearer view of physical automation than demonstrations alone."
-status: draft
-published: false
+status: published
+published: true
+published_at: 2026-11-27
+released_at: 2026-12-01
+publication_url: "https://jobs.skynetproxy.com/analysis/robots-beyond-the-humanoid-demo"
 drafted: 2026-11-07
 research_checked: 2026-12-01
 editorial_prepared: 2026-11-20
-editorial_status: publication_ready
+editorial_status: published
 publication_authorization: granted
 publication_authorized: 2026-12-01
 publication_scheduled_for: 2026-11-27
@@ -77,7 +80,7 @@ That approach leaves room for both displacement and useful new work without inve
 
 ## Source notes
 
-Research checked November 20, 2026; both IFR releases rechecked December 1, 2026. Article date assigned November 27; actual release verification is recorded in the December 1 publication record.
+Research checked November 20, 2026; both IFR releases rechecked December 1, 2026. Article dated November 27 at the owner’s request; released and verified live December 1, 2026.
 
 - **IFR, September 24, 2026:** industry-association estimates of 2025 industrial robot stock and installations; adoption statistics do not identify staffing effects. S15.
 - **IFR, September 30, 2026:** service-robot and humanoid market categories, also measuring 2025; sales do not establish utilization or equivalent human labor. S16.
