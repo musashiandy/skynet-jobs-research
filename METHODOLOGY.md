@@ -1,5 +1,7 @@
 # Methodology
 
+[December 17 implementation evidence](data-notes/2026-12-17-landscape-refresh.md) supersedes the December 16 baseline where an implemented correction is explicitly recorded. Application publication remains separate.
+
 Skynet Jobs is an AI job-risk tracker. The goal is not to claim perfect forecasts. The goal is to make automation exposure, AI adoption, productivity uplift, and workforce displacement signals easier to inspect and discuss.
 
 ## Research posture
@@ -16,6 +18,8 @@ These categories should not be blended into a single claim without labeling.
 
 ## Current data posture
 
+Current audit: [December 16, 2026](audits/2026-12-16/README.md). This note describes interpretation and counting rules; it does not establish that every existing number has adequate provenance. Unsupported occupational figures and missing score derivations remain open findings in that review.
+
 The production website currently uses curated static data. That keeps the public site fast, low-cost, and resilient. Research inputs and methodology notes can evolve independently from runtime infrastructure.
 
 Planned v2 architecture may introduce nightly research workflows that produce reviewed static snapshots. The production site should still prefer static published artifacts over direct runtime database reads for public metrics.
@@ -24,7 +28,7 @@ Planned v2 architecture may introduce nightly research workflows that produce re
 
 Role risk should be treated as a composite index, not a direct probability that a job disappears.
 
-A reasonable role-risk model can include:
+Candidate model dimensions include the following. These are proposed inputs, not a documented calculation of the site's existing 60 scores:
 
 - task automation exposure;
 - share of work tasks affected by AI;
@@ -48,22 +52,17 @@ These are communication bands, not mathematically precise categories.
 
 ## Layoff attribution model
 
-Layoff tracker entries should be labeled by evidence type:
+The current workforce tracker uses distinct event types, quantities, source-review status and categorical attribution. The numerical AI-link score described in early July notes is historical and is not the current aggregation rule.
 
-- Company stated AI: the company, executive, filing, or official communication directly connects AI, automation, agents, machine learning, or AI productivity to the workforce change.
-- AI-linked restructuring: AI is materially linked through reallocation, AI-native org design, infrastructure funding, role redesign, or AI-focused transfers, but direct one-for-one replacement is not claimed.
-- Analyst attribution: a credible analyst or reporter connects the layoff to AI productivity or automation, but the company did not clearly state the connection.
+Attribution categories distinguish company-stated AI rationale, contextual links, analyst attribution, no established link and unverified attribution. A company-stated rationale can describe investment reallocation or organizational change; it does not independently identify worker-level substitution or causation.
 
-The public site's "AI link score" is a directional signal estimate. It is not a claim that AI directly replaced that percentage of workers.
+Keep announced reduction plans, completed layoffs, contractor reductions, attrition, hiring avoidance, headcount change and workload equivalents distinct. Preserve source dates, status at disclosure, effective periods, geography, units, percentage denominators, uncertainty bounds and overlapping event scope.
 
-Suggested AI link score bands:
+Only source-reviewed, explicitly eligible records with cleared overlap enter matching event-type/unit figures. The current aggregation admits reviewed layoff plans and completed layoffs in people, positions or FTE, subject to quantity/bounds checks. Other signals remain individually visible outside these figures. Never calculate a single mixed AI-job-loss total.
 
-- 90-100: direct company statement, filing, or clear product-driven displacement signal.
-- 70-89: strong AI-linked restructuring or reallocation signal, but not direct replacement.
-- 40-69: plausible analyst attribution or mixed signal with other business drivers.
-- 0-39: generally too weak for the AI-attributed layoff tracker unless included as a negative example or watchlist item.
+Unknown quantities remain unknown. Open upper bounds are not eligible for the combined lower-bound figures; strict lower bounds retain their operator. Do not turn percentages into exact cuts using old workforce baselines or combine related announcement tranches without reconciliation.
 
-Scores should be reviewed when better primary reporting appears.
+Source interpretation review verifies what a dated disclosure supports. It is not proof of completed separations, comprehensive event coverage or current AI causation. Update completion only from subsequent evidence about that same event, not an elapsed deadline. See [attribution and counting rules](methodology/ai-layoff-attribution.md).
 
 ## Change discipline
 

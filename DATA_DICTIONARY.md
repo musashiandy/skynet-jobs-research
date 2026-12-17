@@ -1,10 +1,14 @@
 # Data Dictionary
 
+[December 17 implementation evidence](data-notes/2026-12-17-landscape-refresh.md) supersedes the December 16 baseline where an implemented correction is explicitly recorded. Application publication remains separate.
+
 This file defines public-facing Skynet Jobs metric concepts. It does not describe private application internals.
+
+Current-state review: [December 16, 2026](audits/2026-12-16/README.md). A definition is not evidence that every existing value is verified. The audit records the missing provenance and unsupported precision in older catalogs.
 
 ## Role risk score
 
-A 0-100 composite index representing estimated exposure to AI and automation pressure.
+A legacy /100 editorial index. Per-role derivation, input weights and calibration dates are not recorded; the December source refresh does not recalibrate it.
 
 Interpretation: higher values indicate greater exposure, not guaranteed displacement.
 
@@ -25,9 +29,9 @@ Important: adoption definitions vary by source and should be documented per metr
 
 ## Workers impacted
 
-A broad public-facing indicator for workers affected by AI-related workforce changes, automation exposure, task redesign, or displacement signals.
+Historical umbrella wording, unsuitable for a single current aggregate. The workforce tracker keeps announced plans, completed layoffs, contractor reductions, attrition, hiring avoidance, net headcount change and workload equivalents separate.
 
-Important: this should not be presented as a direct BLS statistic unless the underlying metric is specifically from BLS.
+Do not add these measures or label their combination an observed AI job-loss count. Company-stated AI rationale does not independently establish causation.
 
 ## Productivity uplift
 
@@ -37,37 +41,40 @@ Important: productivity results vary by task, baseline skill, measurement design
 
 ## AI-attributed layoffs
 
-Layoff events or public reports where AI is cited as a contributing factor.
+Use precise wording for the source and event type. A national announcement series with employer-stated AI reasons differs from the site's curated global workforce records. The latter also includes excluded records with contrary or unestablished AI attribution.
 
-Important: attribution quality varies. Some reports cite AI directly, some imply automation, and some reflect company narratives that may be incomplete.
+Counts qualify only under their documented source-review, event-type, unit, overlap and quantity rules. A disclosed plan remains a plan until subsequent evidence establishes what happened.
 
-## AI link score
+## AI attribution and source review
 
-A 0-100 directional estimate of how materially AI appears connected to a layoff or restructuring event.
+Current attribution is categorical: company-stated, contextual, analyst, not-established or unverified. Source-reviewed means the interpretation of a cited dated disclosure has been checked; it is not a current-completion or independent-causation certification.
 
-Interpretation: higher values mean the AI signal is stronger. The score is not a probability that AI directly replaced each affected worker and should not be read as causal precision.
+The numerical AI-link score proposed in July notes is historical and no longer describes the current tracker or its aggregation criteria. Preserve old notes as history; do not resurrect score thresholds as eligibility rules.
 
-Suggested interpretation:
+## Quantity, unit and bounds
 
-- 90-100: direct company-stated AI, automation, or agent connection.
-- 70-89: strong AI-linked restructuring, reallocation, or AI-native org design signal.
-- 40-69: mixed evidence or analyst attribution.
-- below 40: weak signal; generally exclude from the public AI-attributed tracker.
+Record people, positions, FTE, contractors and worker-equivalents distinctly. Preserve exact/approximate/ranged/unknown quantities, strict inequality operators, percentage denominators and timing. An absent or undisclosed quantity is not zero. Related tranches require overlap review before aggregation.
 
-## AI tool maturity
+## Product-source status (replaces numerical maturity)
 
-A 0-100 directional score for how widely deployed, production-ready, and workflow-relevant an AI tool appears to be.
-
-Interpretation: higher maturity indicates stronger current disruption potential, not necessarily better model quality. Maturity can rise when a tool moves from demo to enterprise deployment, ships agentic execution, expands into more geographies, or becomes embedded in a core workflow.
+The December refresh withdraws the 26 unsupported 0–100 maturity ratings. The 30-entry catalog uses vendor-documented, discontinued or source-access-limited statuses with dated source URLs and limitations. Vendor documentation is not an independent capability test, deployment census or employment effect. Discontinued/access-limited products are excluded from current role recommendations.
 
 ## Industrial robot shipments/installations
 
 Annual robot adoption figures, usually sourced from IFR or related robotics reporting.
 
-Important: robotics adoption is not a direct measure of job loss.
+Keep annual industrial installations, year-end operational stock and service-robot sales distinct. State the observation year separately from the report year. Robotics adoption is not a direct measure of job loss.
+
+## Occupational wages and employment
+
+Specify occupation/code, geography, survey, observation period, median versus mean, annual versus hourly basis and employment coverage. OEWS wage-and-salary employment differs from the broader National Employment Matrix. Do not silently map a narrow or gig title to a broader occupation.
+
+The supported career-comparison figures are a separate May 2025 national-median snapshot. They are not starting pay, a predicted wage gain or validation of unsupported older role-card numbers. Decade employment projections are not observed year-over-year changes.
 
 ## Risk movers
 
 Roles whose risk score changed over a defined update period.
 
 Important: no movement should be displayed clearly when data does not support a meaningful change.
+
+The replacement role facts use named BLS occupations, May 2025 wages, 2025 employment and 2025–35 projections. Broader mappings and unavailable comparisons are explicit. Employment includes self-employment, wages exclude it. Hourly medians are retained. No occupation-wide productivity estimate, unsupported annual-change rate, summed sector employment or averaged-median sector wage is retained.

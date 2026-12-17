@@ -1,0 +1,275 @@
+{
+  "reviewScope": "Vendor descriptions and access; not independent capability or employment evaluation",
+  "sources": [
+    {
+      "id": "harvey",
+      "name": "Harvey",
+      "url": "https://www.harvey.ai/",
+      "status": "vendor-documented",
+      "reviewedAt": "2026-12-16",
+      "description": "Legal research, drafting, and document-analysis software.",
+      "limitations": "First-party product description; not an independent capability test, deployment census, or finding of job displacement."
+    },
+    {
+      "id": "cocounsel",
+      "name": "CoCounsel",
+      "url": "https://legal.thomsonreuters.com/en/products/cocounsel",
+      "status": "vendor-documented",
+      "reviewedAt": "2026-12-16",
+      "description": "Thomson Reuters legal AI research and document-workflow assistant.",
+      "limitations": "First-party product description; not an independent capability test, deployment census, or finding of job displacement."
+    },
+    {
+      "id": "suno",
+      "name": "Suno",
+      "url": "https://suno.com/",
+      "status": "vendor-documented",
+      "reviewedAt": "2026-12-16",
+      "description": "Generates music and vocals from prompts.",
+      "limitations": "First-party product description; not an independent capability test, deployment census, or finding of job displacement."
+    },
+    {
+      "id": "udio",
+      "name": "Udio",
+      "url": "https://www.udio.com/",
+      "status": "source-access-limited",
+      "reviewedAt": "2026-12-16",
+      "description": "Music-generation platform; current feature availability could not be established from readable source content.",
+      "limitations": "First-party product description; not an independent capability test, deployment census, or finding of job displacement."
+    },
+    {
+      "id": "waymo",
+      "name": "Waymo",
+      "url": "https://waymo.com/waymo-one/",
+      "status": "vendor-documented",
+      "reviewedAt": "2026-12-16",
+      "description": "Driverless ride-hailing in supported service areas.",
+      "limitations": "First-party product description; not an independent capability test, deployment census, or finding of job displacement."
+    },
+    {
+      "id": "aurora",
+      "name": "Aurora Driver",
+      "url": "https://aurora.tech/",
+      "status": "vendor-documented",
+      "reviewedAt": "2026-12-16",
+      "description": "Autonomous-driving system for commercial freight operations.",
+      "limitations": "First-party product description; not an independent capability test, deployment census, or finding of job displacement."
+    },
+    {
+      "id": "kodiak",
+      "name": "Kodiak Robotics",
+      "url": "https://kodiak.ai/",
+      "status": "vendor-documented",
+      "reviewedAt": "2026-12-16",
+      "description": "Autonomous trucking technology for industrial and highway routes.",
+      "limitations": "First-party product description; not an independent capability test, deployment census, or finding of job displacement."
+    },
+    {
+      "id": "midjourney",
+      "name": "Midjourney",
+      "url": "https://www.midjourney.com/",
+      "status": "vendor-documented",
+      "reviewedAt": "2026-12-16",
+      "description": "Generates and edits images from prompts and references.",
+      "limitations": "First-party product description; not an independent capability test, deployment census, or finding of job displacement."
+    },
+    {
+      "id": "figma-ai",
+      "name": "Figma AI",
+      "url": "https://www.figma.com/ai/",
+      "status": "vendor-documented",
+      "reviewedAt": "2026-12-16",
+      "description": "AI-assisted design and prototyping features within Figma.",
+      "limitations": "First-party product description; not an independent capability test, deployment census, or finding of job displacement."
+    },
+    {
+      "id": "sora",
+      "name": "Sora",
+      "url": "https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation",
+      "status": "discontinued",
+      "reviewedAt": "2026-12-17",
+      "description": "Discontinued OpenAI video-generation service: app/web ended April 26, 2026; API ended September 24, 2026.",
+      "limitations": "First-party product description; not an independent capability test, deployment census, or finding of job displacement."
+    },
+    {
+      "id": "runway",
+      "name": "Runway",
+      "url": "https://runwayml.com/",
+      "status": "vendor-documented",
+      "reviewedAt": "2026-12-16",
+      "description": "AI tools for video generation and creative production.",
+      "limitations": "First-party product description; not an independent capability test, deployment census, or finding of job displacement."
+    },
+    {
+      "id": "copilot",
+      "name": "GitHub Copilot",
+      "url": "https://github.com/features/copilot",
+      "status": "vendor-documented",
+      "reviewedAt": "2026-12-16",
+      "description": "AI coding assistance and agent workflows integrated with development tools.",
+      "limitations": "First-party product description; not an independent capability test, deployment census, or finding of job displacement."
+    },
+    {
+      "id": "cursor",
+      "name": "Cursor",
+      "url": "https://cursor.com/",
+      "status": "vendor-documented",
+      "reviewedAt": "2026-12-16",
+      "description": "AI code editor and coding-agent workflows.",
+      "limitations": "First-party product description; not an independent capability test, deployment census, or finding of job displacement."
+    },
+    {
+      "id": "klarna-ai",
+      "name": "Klarna AI Assistant",
+      "url": "https://www.klarna.com/international/press/klarna-ai-assistant-handles-two-thirds-of-customer-service-chats-in-its-first-month/",
+      "status": "vendor-documented",
+      "reviewedAt": "2026-12-16",
+      "description": "Customer-service AI used within Klarna.",
+      "limitations": "First-party product description; not an independent capability test, deployment census, or finding of job displacement."
+    },
+    {
+      "id": "intercom-fin",
+      "name": "Intercom Fin",
+      "url": "https://www.intercom.com/fin",
+      "status": "vendor-documented",
+      "reviewedAt": "2026-12-16",
+      "description": "Fin customer-service AI for support workflows.",
+      "limitations": "First-party product description; not an independent capability test, deployment census, or finding of job displacement."
+    },
+    {
+      "id": "elevenlabs",
+      "name": "ElevenLabs",
+      "url": "https://elevenlabs.io/",
+      "status": "vendor-documented",
+      "reviewedAt": "2026-12-16",
+      "description": "Speech generation, dubbing, and conversational voice tools.",
+      "limitations": "First-party product description; not an independent capability test, deployment census, or finding of job displacement."
+    },
+    {
+      "id": "deepl",
+      "name": "DeepL",
+      "url": "https://www.deepl.com/",
+      "status": "vendor-documented",
+      "reviewedAt": "2026-12-16",
+      "description": "Machine translation and language-writing software.",
+      "limitations": "First-party product description; not an independent capability test, deployment census, or finding of job displacement."
+    },
+    {
+      "id": "gpt4",
+      "name": "ChatGPT",
+      "url": "https://openai.com/chatgpt/overview/",
+      "status": "vendor-documented",
+      "reviewedAt": "2026-12-16",
+      "description": "ChatGPT general-purpose AI assistant and connected workflows.",
+      "limitations": "First-party product description; not an independent capability test, deployment census, or finding of job displacement."
+    },
+    {
+      "id": "claude",
+      "name": "Claude",
+      "url": "https://www.anthropic.com/claude",
+      "status": "vendor-documented",
+      "reviewedAt": "2026-12-16",
+      "description": "Claude general-purpose AI assistant for text, analysis, and connected work.",
+      "limitations": "First-party product description; not an independent capability test, deployment census, or finding of job displacement."
+    },
+    {
+      "id": "flippy",
+      "name": "Flippy",
+      "url": "https://misorobotics.com/",
+      "status": "vendor-documented",
+      "reviewedAt": "2026-12-16",
+      "description": "Miso Robotics equipment for selected commercial kitchen tasks.",
+      "limitations": "First-party product description; not an independent capability test, deployment census, or finding of job displacement."
+    },
+    {
+      "id": "amazon-go",
+      "name": "Just Walk Out",
+      "url": "https://justwalkout.com/",
+      "status": "vendor-documented",
+      "reviewedAt": "2026-12-16",
+      "description": "Just Walk Out checkout technology for supported retail formats.",
+      "limitations": "First-party product description; not an independent capability test, deployment census, or finding of job displacement."
+    },
+    {
+      "id": "symbotic",
+      "name": "Symbotic",
+      "url": "https://www.symbotic.com/",
+      "status": "vendor-documented",
+      "reviewedAt": "2026-12-16",
+      "description": "Warehouse automation systems for material handling.",
+      "limitations": "First-party product description; not an independent capability test, deployment census, or finding of job displacement."
+    },
+    {
+      "id": "digit",
+      "name": "Digit",
+      "url": "https://www.agilityrobotics.com/",
+      "status": "vendor-documented",
+      "reviewedAt": "2026-12-16",
+      "description": "Agility Robotics bipedal robot for selected logistics workflows.",
+      "limitations": "First-party product description; not an independent capability test, deployment census, or finding of job displacement."
+    },
+    {
+      "id": "john-deere-autonomy",
+      "name": "John Deere Autonomy",
+      "url": "https://www.deere.com/en/autonomous/",
+      "status": "source-access-limited",
+      "reviewedAt": "2026-12-16",
+      "description": "Deere autonomy and precision-agriculture equipment.",
+      "limitations": "First-party product description; not an independent capability test, deployment census, or finding of job displacement."
+    },
+    {
+      "id": "quickbooks-ai",
+      "name": "QuickBooks AI",
+      "url": "https://quickbooks.intuit.com/ai-accounting/",
+      "status": "vendor-documented",
+      "reviewedAt": "2026-12-16",
+      "description": "AI-assisted accounting and business workflows in QuickBooks.",
+      "limitations": "First-party product description; not an independent capability test, deployment census, or finding of job displacement."
+    },
+    {
+      "id": "grammarly",
+      "name": "Grammarly",
+      "url": "https://www.grammarly.com/ai",
+      "status": "vendor-documented",
+      "reviewedAt": "2026-12-16",
+      "description": "Writing assistance for grammar, tone, and drafting.",
+      "limitations": "First-party product description; not an independent capability test, deployment census, or finding of job displacement."
+    },
+    {
+      "id": "agentforce",
+      "name": "Agentforce",
+      "url": "https://www.salesforce.com/agentforce/",
+      "status": "vendor-documented",
+      "reviewedAt": "2026-12-17",
+      "description": "Enterprise AI agents for customer service and business workflows.",
+      "limitations": "Vendor describes the product; listing is not an independent effectiveness evaluation."
+    },
+    {
+      "id": "codex",
+      "name": "Codex",
+      "url": "https://openai.com/codex/",
+      "status": "vendor-documented",
+      "reviewedAt": "2026-12-17",
+      "description": "Coding agent for software development workflows.",
+      "limitations": "Vendor describes the product; listing is not an independent effectiveness evaluation."
+    },
+    {
+      "id": "claude-code",
+      "name": "Claude Code",
+      "url": "https://claude.com/product/claude-code",
+      "status": "vendor-documented",
+      "reviewedAt": "2026-12-17",
+      "description": "Coding agent available through terminal, IDE, desktop, and web interfaces.",
+      "limitations": "Vendor describes the product; listing is not an independent effectiveness evaluation."
+    },
+    {
+      "id": "abridge",
+      "name": "Abridge",
+      "url": "https://www.abridge.com/",
+      "status": "vendor-documented",
+      "reviewedAt": "2026-12-17",
+      "description": "Clinical AI supporting documentation and connected healthcare workflows.",
+      "limitations": "Vendor describes the product; listing is not an independent effectiveness evaluation."
+    }
+  ]
+}

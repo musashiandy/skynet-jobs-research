@@ -2,6 +2,8 @@
 
 This note explains how Skynet Jobs classifies layoffs that may be connected to AI, automation, or AI-era restructuring.
 
+Updated December 16, 2026 to describe the current categorical tracker. The numerical AI-link score proposed in the July research notes is historical; it is not part of the current figure-eligibility rules. See the [accuracy audit](../audits/2026-12-16/README.md) for unresolved freshness and source-access limitations.
+
 ## Core principle
 
 Do not collapse every AI-linked layoff into a direct replacement story.
@@ -39,25 +41,21 @@ Use when credible reporting or analyst consensus links the layoff to AI, but the
 
 This label should be used sparingly and reviewed when better primary evidence appears.
 
-## AI link score
+## No established or unverified link
 
-The AI link score is a directional evidence-strength estimate.
+Record contrary company statements and missing AI evidence explicitly. Ordinary restructuring, merger integration, an AI investment elsewhere in the business, or an exposed occupation is not enough to establish direct replacement. Pending interpretations stay unverified and outside validated figures.
 
-It is not:
+## Event type and figure eligibility
 
-- a causal probability;
-- a claim that AI directly replaced every affected worker;
-- a claim that the company would not have cut jobs without AI;
-- a worker-level displacement estimate.
+Keep announced layoff plans, documented completed layoffs, contractor reductions, attrition, hiring avoidance, annual headcount changes and workload equivalents separate. A count of open roles closed is not a count of people separated; a workload equivalent is not a layoff.
 
-Suggested bands:
+Record the source publication date separately from the announcement/effective period and the interpretation-review date. Preserve people/positions/FTE distinctions, ranges, strict bounds, unknown counts, percentages and their denominators, geography, business unit and overlap relationships.
 
-| Score | Meaning |
-| --- | --- |
-| 90-100 | Direct company/filer AI connection or clear tool-driven displacement signal |
-| 70-89 | Strong AI-linked restructuring or reallocation signal |
-| 40-69 | Mixed signal, analyst attribution, or multiple non-AI business drivers |
-| 0-39 | Too weak for the public AI-attributed tracker except as a watchlist or negative example |
+Only source-reviewed, explicitly eligible layoff plans or completed layoffs with cleared overlap and admissible quantities enter their matching event-type/unit figure. Open upper bounds and other workforce-signal types stay outside combined lower-bound figures. Unknown absolute counts remain unquantified. Do not estimate an exact count from a stale headcount baseline.
+
+The current catalog contains contextual AI-linked plans; eligibility is not a claim of independent AI causation. It also contains source-reviewed exclusions with contrary evidence. A passed expected deadline cannot establish completion. Subsequent disclosures must identify the same plan and actual result before its interpretation is updated.
+
+National U.S. announcement-series figures such as Challenger's have different coverage from this curated global catalog. Never add them together or describe either as a causal AI replacement total.
 
 ## Review questions
 

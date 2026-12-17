@@ -1,0 +1,187 @@
+{
+  "reviewDate": "2026-12-16",
+  "sources": [
+    {
+      "id": "harvey",
+      "url": "https://www.harvey.ai/",
+      "accessedAt": "2026-12-16",
+      "retrieval": "retrieved",
+      "scope": "Vendor-product check only; does not validate the site's maturity score or employment-effect assertions."
+    },
+    {
+      "id": "cocounsel",
+      "url": "https://legal.thomsonreuters.com/en/products/cocounsel",
+      "accessedAt": "2026-12-16",
+      "retrieval": "retrieved",
+      "scope": "Vendor-product check only; does not validate the site's maturity score or employment-effect assertions."
+    },
+    {
+      "id": "suno",
+      "url": "https://suno.com/",
+      "accessedAt": "2026-12-16",
+      "retrieval": "retrieved",
+      "scope": "Vendor-product check only; does not validate the site's maturity score or employment-effect assertions."
+    },
+    {
+      "id": "udio",
+      "url": "https://www.udio.com/",
+      "accessedAt": "2026-12-16",
+      "retrieval": "insufficient-readable-content",
+      "scope": "Vendor-product check only; does not validate the site's maturity score or employment-effect assertions."
+    },
+    {
+      "id": "waymo",
+      "url": "https://waymo.com/waymo-one/",
+      "accessedAt": "2026-12-16",
+      "retrieval": "retrieved",
+      "scope": "Vendor-product check only; does not validate the site's maturity score or employment-effect assertions."
+    },
+    {
+      "id": "aurora",
+      "url": "https://aurora.tech/",
+      "accessedAt": "2026-12-16",
+      "retrieval": "retrieved",
+      "scope": "Vendor-product check only; does not validate the site's maturity score or employment-effect assertions."
+    },
+    {
+      "id": "kodiak",
+      "url": "https://kodiak.ai/",
+      "accessedAt": "2026-12-16",
+      "retrieval": "retrieved",
+      "scope": "Vendor-product check only; does not validate the site's maturity score or employment-effect assertions."
+    },
+    {
+      "id": "midjourney",
+      "url": "https://www.midjourney.com/",
+      "accessedAt": "2026-12-16",
+      "retrieval": "retrieved",
+      "scope": "Vendor-product check only; does not validate the site's maturity score or employment-effect assertions."
+    },
+    {
+      "id": "figma-ai",
+      "url": "https://www.figma.com/ai/",
+      "accessedAt": "2026-12-16",
+      "retrieval": "retrieved",
+      "scope": "Vendor-product check only; does not validate the site's maturity score or employment-effect assertions."
+    },
+    {
+      "id": "sora",
+      "url": "https://openai.com/sora/",
+      "accessedAt": "2026-12-16",
+      "retrieval": "retrieved",
+      "scope": "Vendor-product check only; does not validate the site's maturity score or employment-effect assertions."
+    },
+    {
+      "id": "runway",
+      "url": "https://runwayml.com/",
+      "accessedAt": "2026-12-16",
+      "retrieval": "retrieved",
+      "scope": "Vendor-product check only; does not validate the site's maturity score or employment-effect assertions."
+    },
+    {
+      "id": "copilot",
+      "url": "https://github.com/features/copilot",
+      "accessedAt": "2026-12-16",
+      "retrieval": "retrieved",
+      "scope": "Vendor-product check only; does not validate the site's maturity score or employment-effect assertions."
+    },
+    {
+      "id": "cursor",
+      "url": "https://cursor.com/",
+      "accessedAt": "2026-12-16",
+      "retrieval": "retrieved",
+      "scope": "Vendor-product check only; does not validate the site's maturity score or employment-effect assertions."
+    },
+    {
+      "id": "klarna-ai",
+      "url": "https://www.klarna.com/international/press/klarna-ai-assistant-handles-two-thirds-of-customer-service-chats-in-its-first-month/",
+      "accessedAt": "2026-12-16",
+      "retrieval": "retrieved",
+      "scope": "Vendor-product check only; does not validate the site's maturity score or employment-effect assertions."
+    },
+    {
+      "id": "intercom-fin",
+      "url": "https://www.intercom.com/fin",
+      "accessedAt": "2026-12-16",
+      "retrieval": "retrieved",
+      "scope": "Vendor-product check only; does not validate the site's maturity score or employment-effect assertions."
+    },
+    {
+      "id": "elevenlabs",
+      "url": "https://elevenlabs.io/",
+      "accessedAt": "2026-12-16",
+      "retrieval": "retrieved",
+      "scope": "Vendor-product check only; does not validate the site's maturity score or employment-effect assertions."
+    },
+    {
+      "id": "deepl",
+      "url": "https://www.deepl.com/",
+      "accessedAt": "2026-12-16",
+      "retrieval": "retrieved",
+      "scope": "Vendor-product check only; does not validate the site's maturity score or employment-effect assertions."
+    },
+    {
+      "id": "gpt4",
+      "url": "https://openai.com/chatgpt/overview/",
+      "accessedAt": "2026-12-16",
+      "retrieval": "retrieved",
+      "scope": "Vendor-product check only; does not validate the site's maturity score or employment-effect assertions."
+    },
+    {
+      "id": "claude",
+      "url": "https://www.anthropic.com/claude",
+      "accessedAt": "2026-12-16",
+      "retrieval": "retrieved",
+      "scope": "Vendor-product check only; does not validate the site's maturity score or employment-effect assertions."
+    },
+    {
+      "id": "flippy",
+      "url": "https://misorobotics.com/",
+      "accessedAt": "2026-12-16",
+      "retrieval": "retrieved",
+      "scope": "Vendor-product check only; does not validate the site's maturity score or employment-effect assertions."
+    },
+    {
+      "id": "amazon-go",
+      "url": "https://justwalkout.com/",
+      "accessedAt": "2026-12-16",
+      "retrieval": "retrieved",
+      "scope": "Vendor-product check only; does not validate the site's maturity score or employment-effect assertions."
+    },
+    {
+      "id": "symbotic",
+      "url": "https://www.symbotic.com/",
+      "accessedAt": "2026-12-16",
+      "retrieval": "retrieved",
+      "scope": "Vendor-product check only; does not validate the site's maturity score or employment-effect assertions."
+    },
+    {
+      "id": "digit",
+      "url": "https://www.agilityrobotics.com/",
+      "accessedAt": "2026-12-16",
+      "retrieval": "retrieved",
+      "scope": "Vendor-product check only; does not validate the site's maturity score or employment-effect assertions."
+    },
+    {
+      "id": "john-deere-autonomy",
+      "url": "https://www.deere.com/en/autonomous/",
+      "accessedAt": "2026-12-16",
+      "retrieval": "insufficient-readable-content",
+      "scope": "Vendor-product check only; does not validate the site's maturity score or employment-effect assertions."
+    },
+    {
+      "id": "quickbooks-ai",
+      "url": "https://quickbooks.intuit.com/ai-accounting/",
+      "accessedAt": "2026-12-16",
+      "retrieval": "retrieved",
+      "scope": "Vendor-product check only; does not validate the site's maturity score or employment-effect assertions."
+    },
+    {
+      "id": "grammarly",
+      "url": "https://www.grammarly.com/ai",
+      "accessedAt": "2026-12-16",
+      "retrieval": "retrieved",
+      "scope": "Vendor-product check only; does not validate the site's maturity score or employment-effect assertions."
+    }
+  ]
+}

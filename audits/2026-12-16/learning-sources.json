@@ -1,0 +1,203 @@
+{
+  "reviewDate": "2026-12-16",
+  "sources": [
+    {
+      "provider": "OpenAI",
+      "title": "OpenAI Academy",
+      "url": "https://academy.openai.com/",
+      "accessedAt": "2026-12-16",
+      "redirectedTo": null,
+      "retrieval": "retrieved",
+      "scope": "Destination/provider check; current enrollment, certificates, lab/API costs and employment value are not certified by an accessible landing page."
+    },
+    {
+      "provider": "OpenAI",
+      "title": "OpenAI Cookbook",
+      "url": "https://cookbook.openai.com/",
+      "accessedAt": "2026-12-16",
+      "redirectedTo": "https://developers.openai.com/cookbook",
+      "retrieval": "retrieved",
+      "scope": "Destination/provider check; current enrollment, certificates, lab/API costs and employment value are not certified by an accessible landing page."
+    },
+    {
+      "provider": "Anthropic",
+      "title": "Prompt Engineering Overview",
+      "url": "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview",
+      "accessedAt": "2026-12-16",
+      "redirectedTo": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview",
+      "retrieval": "retrieved",
+      "scope": "Destination/provider check; current enrollment, certificates, lab/API costs and employment value are not certified by an accessible landing page."
+    },
+    {
+      "provider": "Google",
+      "title": "Machine Learning Crash Course",
+      "url": "https://developers.google.com/machine-learning/crash-course",
+      "accessedAt": "2026-12-16",
+      "redirectedTo": null,
+      "retrieval": "retrieved",
+      "scope": "Destination/provider check; current enrollment, certificates, lab/API costs and employment value are not certified by an accessible landing page."
+    },
+    {
+      "provider": "Google Cloud",
+      "title": "Introduction to Generative AI Learning Path",
+      "url": "https://www.cloudskillsboost.google/paths/118",
+      "accessedAt": "2026-12-16",
+      "redirectedTo": "https://www.skills.google/paths/118",
+      "retrieval": "retrieved",
+      "scope": "Destination/provider check; current enrollment, certificates, lab/API costs and employment value are not certified by an accessible landing page."
+    },
+    {
+      "provider": "Kaggle",
+      "title": "Kaggle Learn",
+      "url": "https://www.kaggle.com/learn",
+      "accessedAt": "2026-12-16",
+      "redirectedTo": null,
+      "retrieval": "insufficient-readable-content",
+      "scope": "Destination/provider check; current enrollment, certificates, lab/API costs and employment value are not certified by an accessible landing page."
+    },
+    {
+      "provider": "Microsoft",
+      "title": "Get Started with Artificial Intelligence on Azure",
+      "url": "https://learn.microsoft.com/en-us/training/paths/get-started-with-artificial-intelligence-on-azure/",
+      "accessedAt": "2026-12-16",
+      "redirectedTo": "https://learn.microsoft.com/en-us/training/paths/get-started-ai-apps-agents/",
+      "retrieval": "retrieved",
+      "scope": "Destination/provider check; current enrollment, certificates, lab/API costs and employment value are not certified by an accessible landing page."
+    },
+    {
+      "provider": "Microsoft",
+      "title": "AI for Beginners",
+      "url": "https://github.com/microsoft/AI-For-Beginners",
+      "accessedAt": "2026-12-16",
+      "redirectedTo": null,
+      "retrieval": "retrieved",
+      "scope": "Destination/provider check; current enrollment, certificates, lab/API costs and employment value are not certified by an accessible landing page."
+    },
+    {
+      "provider": "Microsoft",
+      "title": "Generative AI for Beginners",
+      "url": "https://github.com/microsoft/generative-ai-for-beginners",
+      "accessedAt": "2026-12-16",
+      "redirectedTo": null,
+      "retrieval": "retrieved",
+      "scope": "Destination/provider check; current enrollment, certificates, lab/API costs and employment value are not certified by an accessible landing page."
+    },
+    {
+      "provider": "AWS",
+      "title": "AWS Digital Training / Skill Builder",
+      "url": "https://aws.amazon.com/training/digital/",
+      "accessedAt": "2026-12-16",
+      "redirectedTo": null,
+      "retrieval": "retrieved",
+      "scope": "Destination/provider check; current enrollment, certificates, lab/API costs and employment value are not certified by an accessible landing page."
+    },
+    {
+      "provider": "IBM",
+      "title": "IBM SkillsBuild AI Learning",
+      "url": "https://skillsbuild.org/",
+      "accessedAt": "2026-12-16",
+      "redirectedTo": null,
+      "retrieval": "retrieved",
+      "scope": "Destination/provider check; current enrollment, certificates, lab/API costs and employment value are not certified by an accessible landing page."
+    },
+    {
+      "provider": "DeepLearning.AI",
+      "title": "Generative AI for Everyone",
+      "url": "https://www.deeplearning.ai/courses/generative-ai-for-everyone/",
+      "accessedAt": "2026-12-16",
+      "redirectedTo": null,
+      "retrieval": "access-limited",
+      "scope": "Destination/provider check; current enrollment, certificates, lab/API costs and employment value are not certified by an accessible landing page."
+    },
+    {
+      "provider": "Hugging Face",
+      "title": "Hugging Face Learn",
+      "url": "https://huggingface.co/learn",
+      "accessedAt": "2026-12-16",
+      "redirectedTo": null,
+      "retrieval": "retrieved",
+      "scope": "Destination/provider check; current enrollment, certificates, lab/API costs and employment value are not certified by an accessible landing page."
+    },
+    {
+      "provider": "NVIDIA",
+      "title": "Deep Learning Institute Courses",
+      "url": "https://developer.nvidia.com/deep-learning-courses",
+      "accessedAt": "2026-12-16",
+      "redirectedTo": "https://www.nvidia.com/en-us/training/",
+      "retrieval": "retrieved",
+      "scope": "Destination/provider check; current enrollment, certificates, lab/API costs and employment value are not certified by an accessible landing page."
+    },
+    {
+      "provider": "Databricks",
+      "title": "Generative AI Fundamentals",
+      "url": "https://www.databricks.com/resources/learn/training/generative-ai-fundamentals",
+      "accessedAt": "2026-12-16",
+      "redirectedTo": null,
+      "retrieval": "retrieved",
+      "scope": "Destination/provider check; current enrollment, certificates, lab/API costs and employment value are not certified by an accessible landing page."
+    },
+    {
+      "provider": "Salesforce",
+      "title": "Trailhead AI Fundamentals",
+      "url": "https://trailhead.salesforce.com/content/learn/modules/artificial-intelligence-fundamentals",
+      "accessedAt": "2026-12-16",
+      "redirectedTo": null,
+      "retrieval": "retrieved",
+      "scope": "Destination/provider check; current enrollment, certificates, lab/API costs and employment value are not certified by an accessible landing page."
+    },
+    {
+      "provider": "Meta",
+      "title": "Llama Documentation and Recipes",
+      "url": "https://www.llama.com/docs/overview/",
+      "accessedAt": "2026-12-16",
+      "redirectedTo": "https://dev.meta.ai/",
+      "retrieval": "retrieved",
+      "scope": "Destination/provider check; current enrollment, certificates, lab/API costs and employment value are not certified by an accessible landing page."
+    },
+    {
+      "provider": "Cisco",
+      "title": "Networking Academy AI and Data Skills",
+      "url": "https://www.netacad.com/",
+      "accessedAt": "2026-12-16",
+      "redirectedTo": null,
+      "retrieval": "insufficient-readable-content",
+      "scope": "Destination/provider check; current enrollment, certificates, lab/API costs and employment value are not certified by an accessible landing page."
+    },
+    {
+      "provider": "Oracle",
+      "title": "Oracle MyLearn AI Training",
+      "url": "https://mylearn.oracle.com/",
+      "accessedAt": "2026-12-16",
+      "redirectedTo": null,
+      "retrieval": "insufficient-readable-content",
+      "scope": "Destination/provider check; current enrollment, certificates, lab/API costs and employment value are not certified by an accessible landing page."
+    },
+    {
+      "provider": "SAP",
+      "title": "SAP Learning AI and Joule Topics",
+      "url": "https://learning.sap.com/",
+      "accessedAt": "2026-12-16",
+      "redirectedTo": null,
+      "retrieval": "insufficient-readable-content",
+      "scope": "Destination/provider check; current enrollment, certificates, lab/API costs and employment value are not certified by an accessible landing page."
+    },
+    {
+      "provider": "Snowflake",
+      "title": "Snowflake Learning and Cortex AI Topics",
+      "url": "https://learn.snowflake.com/",
+      "accessedAt": "2026-12-16",
+      "redirectedTo": "https://learn.snowflake.com/en/",
+      "retrieval": "retrieved",
+      "scope": "Destination/provider check; current enrollment, certificates, lab/API costs and employment value are not certified by an accessible landing page."
+    },
+    {
+      "provider": "GitHub",
+      "title": "GitHub Skills and Copilot Learning",
+      "url": "https://skills.github.com/",
+      "accessedAt": "2026-12-16",
+      "redirectedTo": null,
+      "retrieval": "insufficient-readable-content",
+      "scope": "Destination/provider check; current enrollment, certificates, lab/API costs and employment value are not certified by an accessible landing page."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "reviewDate": "2026-12-16",
+  "scope": "Additional destinations from the four career tracks. Access and visible provider claims do not certify current enrollment, all costs, credentials or employment outcomes.",
+  "sources": [
+    {"url":"https://www.elementsofai.com/","retrieval":"retrieved","accessedAt":"2026-12-16","note":"Provider describes free online courses."},
+    {"url":"https://www.kaggle.com/learn/intro-to-machine-learning","retrieval":"insufficient-readable-content","accessedAt":"2026-12-16","note":"No readable body returned; curriculum and current access were not cleared."},
+    {"url":"https://www.coursera.org/learn/ai-for-everyone","retrieval":"retrieved","accessedAt":"2026-12-16","note":"Join-for-free wording does not establish free certification or full course access."},
+    {"url":"https://learn.microsoft.com/en-us/training/paths/get-started-with-artificial-intelligence-on-azure/","retrieval":"retrieved","accessedAt":"2026-12-16","note":"Redirects to the renamed AI applications and agents path; update title and destination."},
+    {"url":"https://www.deeplearning.ai/short-courses/chatgpt-prompt-engineering-for-developers/","retrieval":"access-limited","accessedAt":"2026-12-16","note":"Current enrollment and price were not verified."},
+    {"url":"https://developers.google.com/machine-learning/crash-course","retrieval":"retrieved","accessedAt":"2026-12-16","note":"Current official learning destination retrieved."},
+    {"url":"https://www.cloudskillsboost.google/","retrieval":"retrieved","accessedAt":"2026-12-16","note":"Redirects to Google Skills; distinguish any free-credit offers from paid labs and credentials."},
+    {"url":"https://skillbuilder.aws/","retrieval":"insufficient-readable-content","accessedAt":"2026-12-16","note":"Only a minimal page returned; use a named course/provider price statement for specific access claims."}
+  ]
+}

@@ -1,0 +1,232 @@
+{
+  "reviewDate": "2026-12-16",
+  "scope": "Complete local content-catalog inventory and disposition; targeted primary-source verification, not a claim that every source or historical statement has been freshly verified",
+  "applicationCommit": "358f52d979915749c77d938e921e880f8f17b605",
+  "researchBaselineCommit": "f234601159f8c1f7a2720df786e3d751f066613e",
+  "applicationMutated": false,
+  "counts": {
+    "roles": 60,
+    "roleNumericFieldsRequiringProvenance": 240,
+    "tools": 26,
+    "sectors": 14,
+    "archiveHeadlines": 20,
+    "workforceEvents": 48,
+    "workforceSources": 54,
+    "transitionWagesRechecked": 13,
+    "materializedArticles": 17,
+    "catalogAndScheduledArticles": 23,
+    "scheduledDueByReviewDate": 3,
+    "scheduledFuture": 4,
+    "learningCatalogEntries": 22,
+    "additionalGuidanceRecords": 204,
+    "chartAndHeadlineRows": 19,
+    "careerTrackLearningDestinations": 8
+  },
+  "sourceAccessCounts": {
+    "retrieved": 38,
+    "access-limited": 16,
+    "not-returned": 0
+  },
+  "collections": [
+    {
+      "file": "adjacentRoleSkills.ts",
+      "export": "adjacentRoleSkills",
+      "recordCount": 30
+    },
+    {
+      "file": "aiTools.ts",
+      "export": "aiTools",
+      "recordCount": 26
+    },
+    {
+      "file": "aiTools.ts",
+      "export": "aiToolCategories",
+      "recordCount": 16
+    },
+    {
+      "file": "articles.ts",
+      "export": "articles",
+      "recordCount": 17
+    },
+    {
+      "file": "articles.ts",
+      "export": "sortedArticles",
+      "recordCount": 17
+    },
+    {
+      "file": "careerActionFlow.ts",
+      "export": "careerActionFlows",
+      "recordCount": 10
+    },
+    {
+      "file": "careerTracks.ts",
+      "export": "careerTracks",
+      "recordCount": 4
+    },
+    {
+      "file": "careerTransitions.ts",
+      "export": "careerTransitions",
+      "recordCount": 10
+    },
+    {
+      "file": "dailyContent.ts",
+      "export": "dailyHeadlines",
+      "recordCount": 20
+    },
+    {
+      "file": "dailyPolls.ts",
+      "export": "dailyPolls",
+      "recordCount": 14
+    },
+    {
+      "file": "interviewAnswers.ts",
+      "export": "interviewQuestions",
+      "recordCount": 14
+    },
+    {
+      "file": "jobDescriptionPhrases.ts",
+      "export": "decoderPhrases",
+      "recordCount": 29
+    },
+    {
+      "file": "jobDescriptionPhrases.ts",
+      "export": "decoderCategories",
+      "recordCount": 5
+    },
+    {
+      "file": "jobs.ts",
+      "export": "jobs",
+      "recordCount": 60
+    },
+    {
+      "file": "jobs.ts",
+      "export": "aiAdoptionTimeline",
+      "recordCount": 3
+    },
+    {
+      "file": "jobs.ts",
+      "export": "productivityStudies",
+      "recordCount": 4
+    },
+    {
+      "file": "jobs.ts",
+      "export": "layoffSignals",
+      "recordCount": 1
+    },
+    {
+      "file": "jobs.ts",
+      "export": "robotShipments",
+      "recordCount": 7
+    },
+    {
+      "file": "layoffs.ts",
+      "export": "workforceEvents",
+      "recordCount": 48
+    },
+    {
+      "file": "layoffs.ts",
+      "export": "workforceSources",
+      "recordCount": 54
+    },
+    {
+      "file": "layoffs.ts",
+      "export": "uniqueWorkforceYears",
+      "recordCount": 5
+    },
+    {
+      "file": "layoffs.ts",
+      "export": "uniqueWorkforceSectors",
+      "recordCount": 21
+    },
+    {
+      "file": "portfolioProjects.ts",
+      "export": "portfolioProjects",
+      "recordCount": 8
+    },
+    {
+      "file": "quiz.ts",
+      "export": "quizQuestions",
+      "recordCount": 6
+    },
+    {
+      "file": "readinessQuiz.ts",
+      "export": "readinessCategories",
+      "recordCount": 6
+    },
+    {
+      "file": "riskReasons.ts",
+      "export": "riskExplainers",
+      "recordCount": 16
+    },
+    {
+      "file": "riskScoreChanges.ts",
+      "export": "riskScoreChanges",
+      "recordCount": 0
+    },
+    {
+      "file": "sectors.ts",
+      "export": "sectorProfiles",
+      "recordCount": 14
+    },
+    {
+      "file": "taskExposure.ts",
+      "export": "taskExposureFamilies",
+      "recordCount": 10
+    },
+    {
+      "file": "taskPlanner.ts",
+      "export": "plannerFamilies",
+      "recordCount": 3
+    },
+    {
+      "file": "taskPlanner.ts",
+      "export": "plannerEvidence",
+      "recordCount": 2
+    },
+    {
+      "file": "toolStacks.ts",
+      "export": "toolStacks",
+      "recordCount": 6
+    },
+    {
+      "file": "workspaceResources.ts",
+      "export": "workspaceLearningResources",
+      "recordCount": 6
+    }
+  ],
+  "fileSha256": {
+    "src/data/adjacentRoleSkills.ts": "dbe73564b783608b68f13dc42cbee71f3a3f56007981231e8796c2cf7c163201",
+    "src/data/aiTools.ts": "0e28d029b8b60d665ccd9354f14357fed4e1010655bfb8629cfc9fd3c99484c6",
+    "src/data/archive/legacyWorkforceClaims.json": "6b9525eb26f29f76156ed0a90da7df55d6a4bf8ec2da212372a641735a8145f3",
+    "src/data/articles.ts": "1995e452bc74913ecc98c360629741963680d22f549096d882967470a1835e28",
+    "src/data/careerActionFlow.ts": "ab1f4fb6ccba7fc5fb86f930a21dff92e7688304c22e3c023170bde22a7426a0",
+    "src/data/careerTracks.ts": "845ee1938e71c01dd395f9ac735e571bd584bd422e4b68d24e929c368573b614",
+    "src/data/careerTransitions.ts": "20d4f68e426c1242cfeb168f799df8b407de99fc5bfa90683a631ac7801a0cb6",
+    "src/data/dailyContent.ts": "b7a1672de7100eacd9b6957cb9005734de16d83701809aa90b1bdb1b4876bcc2",
+    "src/data/dailyPolls.ts": "53627a9c546134a2ac42a5fdcca5c8ba5a235c0fa8aa653c6319b92080995cef",
+    "src/data/dataFreshness.ts": "a8e336783063ccd0c2ebeb2a324c4732aa67b7b7be21ad3bc13549a818a9f0ce",
+    "src/data/generated/siteMetrics.ts": "01d3f4da8c354ee60bf11b88a4f376af819e07ced49f9f59eed2bd70af1efc71",
+    "src/data/generated/weeklyArticles.json": "62761407fb37c3db804447137a1db22a12a04ab9579516fb8673d5151e95098c",
+    "src/data/interviewAnswers.ts": "246c294dc0e8ca61f953708398e6ee18feca4c184ef2a2eaac570e35f05a8450",
+    "src/data/jobDescriptionPhrases.ts": "489c4ebb579284a85472cc287bc2826a9e79bf1b2c0be2e2f542728af7b3b13d",
+    "src/data/jobs.ts": "1e1933be37b61bc18356ace4dc4a2d85617e8fd6b0539d9a4eff83599a97a348",
+    "src/data/layoffs.ts": "5ee592ae5bc324239e91a7f39aaaeec9354562789046978ed4dec24021022123",
+    "src/data/pivots.ts": "3a11d67fa8c8969d3bcaaef5e6a51f1724100b5dceef7c2d794ab2d947bd22e9",
+    "src/data/portfolioProjects.ts": "9934832f926da5e09b62b49b97fccb60dd45c78351558f6cf1a3c044bd7f1418",
+    "src/data/quiz.ts": "f2ae7183b2cca893ca7a8d8341b30ecacf567ea2f4c68972f47007a3b44700dd",
+    "src/data/readinessQuiz.ts": "b8b4ce789a2a40b12d54ec061488b1e00963de1588e18ede09dfa0b9851a67ac",
+    "src/data/riskReasons.ts": "f1054c7b6372593c8d6e1f48dee89128ab61410f7acc78994fb2308471125eb5",
+    "src/data/riskScoreChanges.ts": "4aa3129dd5742c282fa8029cafae0e7520a47600a640e3a31e9d0450f1f4d1d1",
+    "src/data/sectors.ts": "f60ca595309e327d7c34c9f11b4078e15ed16029fc7f8b71cdfcc737114c0a80",
+    "src/data/taskExposure.ts": "5094997da6e63de01049bc80d2240186348c1e9a53228a47ba2242790f5c0fe9",
+    "src/data/taskPlanner.ts": "2c97867e6428c3c7a8c29c8bd756b6e325e7ab82e67755da08edb65a9223aaf0",
+    "src/data/toolStacks.ts": "68fb275e17af7e8fb683114dfcf67942cc25156768ff34cfcd1de4faad4eae5b",
+    "src/data/transitionRegions.json": "84d0e53bba51aab8a18e3e5ede1f44e337277ea2d487d31e9b3045a79356d43f",
+    "src/data/weeklyBrief.ts": "71f340265ae36a5efdd11d3f2300d16e129f6edd25f2028fecb7b7fc56683685",
+    "src/data/workforceEvents.json": "6950c94e73d4a2b83859b2cdad8225ea88e58ce5ac5df88a6beee57b584bea08",
+    "src/data/workforceSources.json": "3643a5d1568c7fb67c97ff9756d40c4cb3d95e037069b0c7361d7a961a834b7a",
+    "src/data/workforceTypes.ts": "3865bd712fae1b799535ba415cdf701cf822754eec17500bd9d85485963f8191",
+    "src/data/workspaceResources.ts": "b55c3f1f236683976dd25647ad7b3361762a15241ce1d60e7c265d1d71105931",
+    "src/pages/LearnAI.tsx": "5774325d5d469e4eb40e78709abf8dae6b249e6489e51b938f6b76a058f1ab1e"
+  }
+}

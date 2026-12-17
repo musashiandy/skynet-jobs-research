@@ -1,0 +1,44 @@
+[
+  {
+    "slug": "september-jobs-report-low-hire-low-fire-signal",
+    "originalDate": "2026-10-03",
+    "updatedAt": "2026-12-17",
+    "correctionNote": "Corrected December 17: removed unsupported comparisons and the suggestion that one month’s sector changes validate the site’s AI indices. Preserved the October 2 release vintage and added the newer November release separately."
+  },
+  {
+    "slug": "microsoft-voluntary-exit-offer-60000-signal",
+    "originalDate": "2026-10-31",
+    "updatedAt": "2026-12-17",
+    "correctionNote": "Corrected December 17: replaced the revenue-page citation with Microsoft’s annual report, dated the headcount denominator, and removed unsupported market-capitalization comparisons, exit scenarios, and categorical claims about legal disclosure requirements. No acceptance or completed-departure count is established here."
+  },
+  {
+    "slug": "microsoft-layoffs-ai-reallocation",
+    "originalDate": "2026-07-02",
+    "updatedAt": "2026-12-17",
+    "correctionNote": "Corrected December 17: this catalog entry is dated July 2, but the company statement discussed below was published July 6. The original source chronology was inconsistent; the original date is retained as a record, not evidence the July 6 disclosure was available on July 2. Added the direct source and removed unsupported spending claims."
+  },
+  {
+    "slug": "meta-layoffs-ai-efficiency",
+    "originalDate": "2026-07-09",
+    "updatedAt": "2026-12-17",
+    "correctionNote": "Corrected December 17: removed the combined layoffs-and-transfers headline and unsupported numerical spending and productivity assertions. The revised historical analysis uses Meta’s April 29 prepared remarks and keeps employer statements separate from causal evidence."
+  },
+  {
+    "slug": "what-ai-exposure-actually-means",
+    "originalDate": "2026-06-28",
+    "updatedAt": "2026-12-17",
+    "correctionNote": "December 17 source and framing update: this is editorial analysis of possible task and training effects, not a measured occupation-wide outcome or a derivation of the site’s legacy scores."
+  },
+  {
+    "slug": "why-junior-roles-feel-pressure-first",
+    "originalDate": "2026-06-21",
+    "updatedAt": "2026-12-17",
+    "correctionNote": "December 17 source and framing update: this is editorial analysis of possible task and training effects, not a measured occupation-wide outcome or a derivation of the site’s legacy scores."
+  },
+  {
+    "slug": "ai-is-spreading-why-jobs-numbers-disagree",
+    "originalDate": "2026-11-18",
+    "updatedAt": "2026-12-17",
+    "correctionNote": "December 17: repaired the companion evidence link. Numerical observations retain their stated historical source periods; current dashboard figures are reported separately."
+  }
+]

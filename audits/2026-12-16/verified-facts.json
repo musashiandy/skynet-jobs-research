@@ -1,0 +1,221 @@
+{
+  "reviewDate": "2026-12-16",
+  "reviewType": "AI-assisted primary-source review; not a human sign-off or live-site release",
+  "facts": [
+    {
+      "id": "challenger-november-2026",
+      "publisher": "Challenger, Gray & Christmas",
+      "title": "November 2026 Job Cut Announcement Report",
+      "publishedAt": "2026-12-03",
+      "period": "January–November 2026",
+      "url": "https://www.challengergray.com/wp-content/uploads/2026/12/Challenger-Report-November-2026.pdf",
+      "values": {
+        "aiCitedYtd": 142393,
+        "allAnnouncedYtd": 692510,
+        "aiCitedNovember": 20992,
+        "allAnnouncedNovember": 75321
+      },
+      "limits": "U.S.-based employer announcements and stated reasons; not completed separations or independent AI causation. Do not add to the curated global event list.",
+      "accessedAt": "2026-12-16"
+    },
+    {
+      "id": "ifr-industrial-2026",
+      "publisher": "International Federation of Robotics",
+      "title": "World Robotics 2026 – Industrial Robots: Executive Summary",
+      "publishedAt": "2026-09-24",
+      "period": "2025 observed stock and installations",
+      "url": "https://ifr.org/img/worldrobotics/Executive_Summary_WR_2026_-_Industrial_Robots.pdf",
+      "values": {
+        "operationalStock": 5079078,
+        "annualInstallations": 603307
+      },
+      "limits": "Global industrial robots; stock and annual flow are separate. Forecast 2026 installations are not observed 2026 totals; robots are not worker equivalents.",
+      "accessedAt": "2026-12-16"
+    },
+    {
+      "id": "bls-fastest-growing-2025-35",
+      "publisher": "U.S. Bureau of Labor Statistics",
+      "title": "Table 1.3 Fastest growing occupations, 2025 and projected 2035",
+      "publishedAt": null,
+      "modifiedAt": "2026-08-27",
+      "period": "2025–2035 projections; May 2025 wages",
+      "url": "https://www.bls.gov/emp/tables/fastest-growing-occupations.htm",
+      "values": {
+        "fastestGrowing": "Nurse practitioners",
+        "projectedGrowthPercent": 41,
+        "windTurbineTechnicianProjectedGrowthPercent": 29.5,
+        "windTurbineTechnicianMedianAnnualUsd": 64120
+      },
+      "limits": "Projected decade growth, not observed annual growth; national occupational definitions and wage coverage apply. Modified date is not an established original publication date.",
+      "accessedAt": "2026-12-16"
+    },
+    {
+      "id": "mckinsey-state-of-ai-2025",
+      "publisher": "McKinsey",
+      "title": "The state of AI in 2025: Agents, innovation, and transformation",
+      "publishedAt": "2025-11-05",
+      "period": "2025 survey report; separate from older 78% wave",
+      "url": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai-2025",
+      "values": {
+        "respondentsReportingRegularOrganizationalUsePercent": 88,
+        "previousWavePercent": 78
+      },
+      "limits": "Respondents reporting organizational use in at least one business function; not a census of all firms, workers, or tasks. Align chart years to survey/report waves.",
+      "accessedAt": "2026-12-16"
+    },
+    {
+      "id": "mckinsey-state-of-ai-2026",
+      "publisher": "McKinsey",
+      "title": "The state of AI in 2026: On the road to ROI",
+      "publishedAt": "2026-08-25",
+      "period": "Survey May 4–June 8, 2026",
+      "url": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai",
+      "values": {
+        "respondents": 1719,
+        "countries": 97,
+        "enterpriseScalingPercent": 44
+      },
+      "limits": "Commercial survey, not measured employment or universal productivity. Enterprise scaling is a different endpoint from use in any function; no exact new adoption point inferred from 'nearly nine in ten'.",
+      "accessedAt": "2026-12-16"
+    },
+    {
+      "id": "goldman-exposure-2023",
+      "publisher": "Goldman Sachs Research",
+      "title": "Generative AI could raise global GDP by 7%",
+      "publishedAt": "2023-04-05",
+      "period": "2023 modeled exposure scenario",
+      "url": "https://www.goldmansachs.com/insights/articles/generative-ai-could-raise-global-gdp-by-7-percent",
+      "values": {
+        "fullTimeJobEquivalentsPotentiallyExposed": 300000000
+      },
+      "limits": "Equivalent amount of work potentially exposed to automation; not 300 million identified workers, forecast layoffs, or an observed current loss count.",
+      "accessedAt": "2026-12-16"
+    },
+    {
+      "id": "copilot-task-study",
+      "publisher": "Microsoft Research; Peng, Kalliamvakou, Cihon and Demirer",
+      "title": "The Impact of AI on Developer Productivity: Evidence from GitHub Copilot",
+      "publishedAt": null,
+      "publicationMonth": "2023-02",
+      "period": "Controlled JavaScript HTTP-server task; earlier-generation tools",
+      "url": "https://www.microsoft.com/en-us/research/publication/the-impact-of-ai-on-developer-productivity-evidence-from-github-copilot/",
+      "values": {
+        "reportedTaskCompletionSpeedupPercent": 55.8
+      },
+      "limits": "Specific experiment, not an occupation-wide productivity estimate or current accepted-software-delivery result. State the task-time denominator rather than comparing all study bars as the same endpoint.",
+      "accessedAt": "2026-12-16"
+    },
+    {
+      "id": "hbs-bcg-frontier",
+      "publisher": "Harvard Business School AI Institute",
+      "title": "Navigating the Jagged Technological Frontier",
+      "publishedAt": "2023-09-21",
+      "period": "2023 experiment with 758 BCG consultants",
+      "url": "https://aiinstitute.hbs.edu/navigating-the-jagged-technological-frontier/",
+      "values": {
+        "consultants": 758,
+        "taskSpeedImprovementApproxPercent": 25,
+        "taskCompletionImprovementApproxPercent": 12
+      },
+      "limits": "Results for tasks within the tested AI capability frontier; speed, volume and quality are different outcomes. Not a universal 25% uplift.",
+      "accessedAt": "2026-12-16"
+    },
+    {
+      "id": "support-productivity-qje",
+      "publisher": "Quarterly Journal of Economics; Brynjolfsson, Li and Raymond",
+      "title": "Generative AI at Work",
+      "publishedAt": null,
+      "publicationYear": 2025,
+      "period": "Study of 5,172 customer-support agents",
+      "url": "https://doi.org/10.1093/qje/qjae044",
+      "values": {
+        "agents": 5172,
+        "issuesResolvedPerHourIncreasePercent": 15
+      },
+      "limits": "Deployment-specific field evidence with heterogeneous effects. Preserve the published version and metric; do not generalize to all support jobs.",
+      "accessedAt": "2026-12-16"
+    },
+    {
+      "id": "metr-design-update",
+      "publisher": "METR",
+      "title": "We are Changing our Developer Productivity Experiment Design",
+      "publishedAt": "2026-02-24",
+      "period": "Early-2025 experiment and later selection/measurement problems",
+      "url": "https://metr.org/blog/2026-02-24-uplift-update/",
+      "values": {
+        "early2025TaskTimeIncreasePercent": 19
+      },
+      "limits": "Early-2025 slowdown is not a universal current estimate. METR describes later results as unreliable for measuring current uplift because of selection and measurement effects.",
+      "accessedAt": "2026-12-16"
+    },
+    {
+      "id": "klarna-workload-2024",
+      "publisher": "Klarna",
+      "title": "Klarna AI assistant handles two-thirds of customer service chats in its first month",
+      "publishedAt": "2024-02-27",
+      "period": "First month of assistant operation, reported February 2024",
+      "url": "https://www.klarna.com/international/press/klarna-ai-assistant-handles-two-thirds-of-customer-service-chats-in-its-first-month/",
+      "values": {
+        "reportedWorkloadEquivalentFullTimeAgents": 700
+      },
+      "limits": "Company-reported workload equivalence; does not document 700 layoffs. Live-agent access remained available.",
+      "accessedAt": "2026-12-16"
+    },
+    {
+      "id": "sora-discontinued",
+      "publisher": "OpenAI",
+      "title": "What to know about the Sora discontinuation",
+      "publishedAt": null,
+      "period": "App/web ended April 26, 2026; API ended September 24, 2026",
+      "url": "https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation",
+      "values": {
+        "appWebDiscontinuedAt": "2026-04-26",
+        "apiDiscontinuedAt": "2026-09-24"
+      },
+      "limits": "Provider documentation establishes service availability, not employment effects. Page shows a relative update date; no exact original publication date inferred.",
+      "accessedAt": "2026-12-16"
+    },
+    {
+      "id": "microsoft-annual-2026",
+      "publisher": "Microsoft",
+      "title": "Microsoft 2026 Annual Report",
+      "publishedAt": null,
+      "period": "Fiscal year ended June 30, 2026",
+      "url": "https://www.microsoft.com/investor/reports/ar26/index.html",
+      "values": {
+        "gaapNetIncomeUsdMillions": 133749,
+        "fullTimeEmployeesAtJune30": 223000
+      },
+      "limits": "GAAP net income is $133.749bn, approximately $133.75bn. June 30 headcount is a dated denominator for October eligibility, not proof of simultaneous workforce size or actual exits.",
+      "accessedAt": "2026-12-16"
+    },
+    {
+      "id": "fico-october-2026",
+      "publisher": "Fair Isaac Corporation / SEC",
+      "title": "Form 8-K, Item 2.05, October 6, 2026",
+      "publishedAt": "2026-10-06",
+      "period": "Plan committed October 1, 2026; expected substantial completion fiscal Q3 2027",
+      "url": "https://www.sec.gov/Archives/edgar/data/814547/000119312526415732/d127042d8k.htm",
+      "values": {
+        "plannedPositionsPercentApprox": 15,
+        "absoluteCount": null
+      },
+      "limits": "New coverage candidate, not added to app totals. AI-driven product development is one of several stated restructuring mechanisms. No exact employee count or completed separations inferred.",
+      "accessedAt": "2026-12-16"
+    },
+    {
+      "id": "bls-november-2026",
+      "publisher": "U.S. Bureau of Labor Statistics",
+      "title": "The Employment Situation — November 2026",
+      "publishedAt": "2026-12-04",
+      "period": "November 2026 initial estimates",
+      "url": "https://www.bls.gov/news.release/archives/empsit_12042026.pdf",
+      "values": {
+        "nonfarmPayrollChange": -6000,
+        "unemploymentRatePercent": 4
+      },
+      "limits": "Latest monthly release located in this review; revisable survey estimates without AI attribution. Keep dated historical articles and their original data vintages distinct.",
+      "accessedAt": "2026-12-16"
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "reviewedAt": "2026-12-17",
+  "events": [
+    {
+      "id": "fico-2026-october",
+      "companyId": "fico",
+      "company": "FICO",
+      "sector": "Financial technology",
+      "date": "2026-10-06",
+      "effectivePeriod": "Plan committed October 1, 2026; substantial completion expected by fiscal Q3 2027",
+      "geography": "Across the company; no country breakdown supplied",
+      "businessUnit": "Company-wide",
+      "quantity": {
+        "lower": null,
+        "upper": null,
+        "unit": "positions",
+        "kind": "unknown",
+        "approximate": true,
+        "reportedText": "Approximately 15% of positions; absolute count not supplied"
+      },
+      "workforcePercentage": {
+        "value": 15,
+        "denominator": "Positions across Fair Isaac Corporation",
+        "approximate": true
+      },
+      "reason": "FICO disclosed a workforce-reduction plan involving organizational layers, operating structure, processes and tools, and AI-driven product development. AI is one of several mechanisms, not a quantified sole cause.",
+      "rolesAffected": [
+        "Positions across the company"
+      ],
+      "sourceIds": [
+        "fico-october-2026-8k"
+      ],
+      "reviewStatus": "source-reviewed",
+      "reviewedAt": "2026-12-17",
+      "dateKind": "company-publication",
+      "eventType": "layoff_plan",
+      "status": "announced",
+      "aiAttribution": "company-stated",
+      "mechanism": "mixed",
+      "relatedEventIds": [],
+      "overlapStatus": "clear",
+      "aggregation": "eligible",
+      "exclusionReason": null
+    },
+    {
+      "id": "dnb-2026-october",
+      "companyId": "dnb",
+      "company": "DNB",
+      "sector": "Banking",
+      "date": "2026-10-06",
+      "effectivePeriod": "Downsizing expected in Q4 2026; full cost effect from Q2 2027",
+      "geography": "Technology & Services; release does not supply a country breakdown",
+      "businessUnit": "Technology & Services",
+      "quantity": {
+        "lower": 400,
+        "upper": 400,
+        "unit": "FTE",
+        "kind": "approximate",
+        "approximate": true,
+        "reportedText": "About 400 full-time equivalents"
+      },
+      "workforcePercentage": null,
+      "reason": "DNB linked a Technology & Services restructuring and downsizing to agentic-AI-enabled processes and a changed skills mix. Expected completion is not documented completion, and FTEs are not a count of individual people.",
+      "rolesAffected": [
+        "Technology & Services"
+      ],
+      "sourceIds": [
+        "dnb-october-2026-release"
+      ],
+      "reviewStatus": "source-reviewed",
+      "reviewedAt": "2026-12-17",
+      "dateKind": "company-publication",
+      "eventType": "layoff_plan",
+      "status": "announced",
+      "aiAttribution": "company-stated",
+      "mechanism": "mixed",
+      "relatedEventIds": [],
+      "overlapStatus": "clear",
+      "aggregation": "eligible",
+      "exclusionReason": null
+    },
+    {
+      "id": "barclays-2026-october",
+      "companyId": "barclays",
+      "company": "Barclays",
+      "sector": "Banking",
+      "date": "2026-10-22",
+      "effectivePeriod": "Expected reduction from structural cost actions taken in FY26; subject to consultation",
+      "geography": "Group disclosure; no country split for the reduction supplied",
+      "businessUnit": "FY26 structural cost actions",
+      "quantity": {
+        "lower": 5000,
+        "upper": 5000,
+        "unit": "people",
+        "kind": "approximate",
+        "approximate": true,
+        "reportedText": "c.5,000 FTE; source footnote defines this as full-time employees, not full-time equivalents"
+      },
+      "workforcePercentage": {
+        "value": 5,
+        "denominator": "Employees impacted by FY26 structural cost actions, as presented by Barclays",
+        "approximate": true
+      },
+      "reason": "Barclays presented an expected reduction in full-time employees from FY26 structural cost actions alongside organizational simplification and technology change driven by AI. The source calls the figure FTE but explicitly defines it as full-time employees; it is recorded as people here. The c.60% support-functions statement applies to H2 actions, not necessarily all FY26 reductions.",
+      "rolesAffected": [
+        "Group structural cost actions; precise role breakdown not supplied"
+      ],
+      "sourceIds": [
+        "barclays-q3-2026-presentation"
+      ],
+      "reviewStatus": "source-reviewed",
+      "reviewedAt": "2026-12-17",
+      "dateKind": "company-publication",
+      "eventType": "layoff_plan",
+      "status": "announced",
+      "aiAttribution": "company-stated",
+      "mechanism": "mixed",
+      "relatedEventIds": [],
+      "overlapStatus": "clear",
+      "aggregation": "eligible",
+      "exclusionReason": null
+    },
+    {
+      "reviewStatus": "source-reviewed",
+      "reviewedAt": "2026-12-17",
+      "dateKind": "company-publication",
+      "status": "announced",
+      "mechanism": "mixed",
+      "relatedEventIds": [],
+      "overlapStatus": "clear",
+      "id": "vanta-2026-december",
+      "companyId": "vanta",
+      "company": "Vanta",
+      "sector": "Security software",
+      "date": "2026-12-16",
+      "effectivePeriod": "Team reduction announced in the December 16 company note; final separation timing not independently established",
+      "geography": "Company team; no geographic breakdown supplied",
+      "businessUnit": "Company-wide",
+      "eventType": "layoff_plan",
+      "quantity": {
+        "lower": null,
+        "upper": null,
+        "unit": "people",
+        "kind": "unknown",
+        "approximate": true,
+        "reportedText": "About 16% of the team; no absolute count in the company note"
+      },
+      "workforcePercentage": {
+        "value": 16,
+        "denominator": "Vanta team",
+        "approximate": true
+      },
+      "reason": "Vanta described a smaller team, overlapping responsibilities, approval overhead, and changes in software development. AI is contextual to the technology discussion, rather than an explicit measured replacement claim in the retained first-party passage. The note does not provide an absolute number; this record does not multiply the percentage by an external headcount.",
+      "rolesAffected": [
+        "GTM, G&A and EPD discussed; affected-role counts not supplied"
+      ],
+      "aiAttribution": "contextual",
+      "sourceIds": [
+        "vanta-december-2026-note"
+      ],
+      "aggregation": "eligible",
+      "exclusionReason": null
+    },
+    {
+      "reviewStatus": "source-reviewed",
+      "reviewedAt": "2026-12-17",
+      "dateKind": "company-publication",
+      "status": "announced",
+      "mechanism": "mixed",
+      "relatedEventIds": [],
+      "overlapStatus": "clear",
+      "id": "pg-2026-november",
+      "companyId": "pg",
+      "company": "Procter & Gamble",
+      "sector": "Consumer goods",
+      "date": "2026-11-19",
+      "effectivePeriod": "Commitment by 2030, not completed reductions",
+      "geography": "Product supply workforce; no country breakdown in retained slide",
+      "businessUnit": "Product supply, including contractors",
+      "eventType": "headcount_change",
+      "quantity": {
+        "lower": null,
+        "upper": null,
+        "unit": "positions",
+        "kind": "unknown",
+        "approximate": true,
+        "reportedText": "20–30% product-supply workforce reduction including contractors by 2030; no comparable absolute count"
+      },
+      "workforcePercentage": null,
+      "reason": "Investor Day slide 64 sets a 20–30% product-supply workforce reduction commitment by 2030, explicitly including contractors, in the Supply 3.0 presentation. The range and mixed population are preserved in text; no single percentage or absolute employee layoff figure is inferred.",
+      "rolesAffected": [
+        "Product supply employees and contractors"
+      ],
+      "aiAttribution": "contextual",
+      "sourceIds": [
+        "pg-november-2026-investor-day"
+      ],
+      "aggregation": "excluded",
+      "exclusionReason": "Prospective workforce target across employees and contractors, not a comparable absolute layoff count. No separation mechanism or AI-only attribution established by this slide."
+    }
+  ],
+  "sources": [
+    {
+      "id": "fico-october-2026-8k",
+      "title": "Form 8-K, Item 2.05",
+      "publisher": "Fair Isaac Corporation / SEC",
+      "publishedAt": "2026-10-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/814547/000119312526415732/d127042d8k.htm",
+      "kind": "filing",
+      "excerpt": "approximately 15% of positions",
+      "supports": "October 1 workforce-reduction plan; about 15% of positions; multiple mechanisms including AI-driven development; expected substantial completion fiscal Q3 2027.",
+      "limitations": "No absolute count supplied. Plan and company rationale do not establish completed separations or AI-only causation.",
+      "accessedAt": "2026-12-17"
+    },
+    {
+      "id": "dnb-october-2026-release",
+      "title": "DNB is making organisational changes in Technology & Services",
+      "publisher": "DNB",
+      "publishedAt": "2026-10-06",
+      "url": "https://www.ir.dnb.no/press-and-reports/press-releases/dnb-making-organisational-changes-technology-services-2485833",
+      "kind": "company",
+      "excerpt": "about 400 full-time equivalents (FTEs)",
+      "supports": "Technology & Services restructuring and planned downsizing linked to AI-enabled processes and changing skills, with Q4 2026 expected completion.",
+      "limitations": "FTEs differ from individual people; expected completion is not verified actual completion. No country split or independent causal estimate.",
+      "accessedAt": "2026-12-17"
+    },
+    {
+      "id": "barclays-q3-2026-presentation",
+      "title": "Q3 2026 Results Presentation, slide 10",
+      "publisher": "Barclays",
+      "publishedAt": "2026-10-22",
+      "url": "https://home.barclays/content/dam/home-barclays/documents/investor-relations/ResultAnnouncements/Q32026Results/Q326-Results-Presentation.pdf",
+      "kind": "company",
+      "excerpt": "Expected reduction in full-time employees from SCAs taken in FY26",
+      "supports": "Approximately 5,000 expected full-time employee reductions from FY26 structural cost actions; consultation conditions; AI-driven technology change and simplification.",
+      "limitations": "Source uses FTE but footnote defines full-time employees. Not completed reductions, an AI-only count, or a country-specific count. c.60% support-functions statement applies to H2 actions.",
+      "accessedAt": "2026-12-17"
+    },
+    {
+      "id": "vanta-december-2026-note",
+      "title": "Changes to Vanta’s team",
+      "publisher": "Vanta / Christina Cacioppo",
+      "publishedAt": "2026-12-16",
+      "accessedAt": "2026-12-17",
+      "url": "https://www.vanta.com/resources/changes-to-vantas-team",
+      "kind": "company",
+      "excerpt": "reducing the size of our team by about 16%",
+      "supports": "Company note discloses team reduction and describes organizational overlap and changed software-development work.",
+      "limitations": "Official page date is December 16, despite December 15 U.S. reporting. No absolute headcount supplied; no external-denominator calculation retained. AI context does not establish direct replacement or completed departures."
+    },
+    {
+      "id": "pg-november-2026-investor-day",
+      "title": "P&G Investor Day 2026, product supply presentation, slide 64",
+      "publisher": "Procter & Gamble",
+      "publishedAt": "2026-11-19",
+      "accessedAt": "2026-12-17",
+      "url": "https://s204.q4cdn.com/332108499/files/content_files/PG-Investor-Day-2026-web.pdf",
+      "kind": "company",
+      "excerpt": "PS Workforce Reductions including Contractors",
+      "supports": "Commitment by 2030: 20–30% product-supply workforce reductions including contractors.",
+      "limitations": "Full PDF retrieved directly after browser extraction failed. Slide 64 preserves a mixed employee/contractor population, percentage range, and future target; no employee layoff count or sole AI cause established."
+    }
+  ]
+}

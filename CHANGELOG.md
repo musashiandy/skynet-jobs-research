@@ -1,5 +1,21 @@
 # Changelog
 
+## 2026-12-17
+
+- Added the landscape implementation ledger and public factual/source extracts for 60 occupational mappings, 30 tools, five workforce additions and seven article corrections.
+- Recorded current BLS, Challenger, IFR, McKinsey and Anthropic observations with source periods, populations and limits; kept the December 16 audit as the historical baseline.
+- Documented withdrawal of unsupported annual-change, productivity and maturity numbers, overlapping-sector aggregates, and deterministic career assertions. Legacy indices remain uncalibrated and explicitly labeled.
+- Documented the Barclays full-time-employee versus DNB FTE distinction, Vanta’s primary-source date and missing absolute count, and P&G’s excluded mixed-population target.
+- Repaired public links to a new dated replacement ledger without fabricating missing historical memos. Companion evidence publication does not establish application deployment.
+
+## 2026-12-16 — accuracy and freshness audit
+
+- Added a [site-wide review](audits/2026-12-16/README.md), row-level disposition ledgers, source-access records and a 15-item primary-source fact register. Recorded application baseline hashes and explicit verification limits.
+- Rechecked all 13 career-comparison wages against current BLS profiles and reproduced the existing workforce summary using its shared validator/aggregator. Attempted all 54 original workforce source URLs, recording 38 readable returns and 16 access limits without inferring current completion.
+- Documented obsolete Sora availability, Klarna workload-equivalence errors, unsupported occupational measurements, stale headline figures, deterministic sector/tool claims, evidence-link gaps and scheduled-release verification limits.
+- Corrected this repository's current-methodology description: numerical AI-link scores are historical; event types, units, scope, review state and categorical attribution govern current workforce figures. Proposed scoring dimensions are not a reproducible derivation of individual role scores.
+- No application data, exposure scores, scheduled payloads or deployments changed. Research review is not human editorial approval or blanket factual clearance.
+
 ## 2026-12-01 — weekly article authorization
 
 Approved seven weekly installments dated November 27–January 8. Robotics primary sources rechecked December 1; released and verified live December 1 with a November 27 article date. The remaining six retain their November 20 research cutoff and are scheduled, not yet published. See [release evidence](data-notes/2026-12-01-weekly-article-release.md).

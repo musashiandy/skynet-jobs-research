@@ -2,6 +2,8 @@
 
 This document tracks the public methodology for translating source evidence into role-risk scores.
 
+**Status after the December 16, 2026 audit:** the dimensions below are candidates, not an implemented, reproducible derivation for each existing role score. No weights, per-role input observations or calibration record are supplied here. Scores are editorial indices; presenting them as `/100` avoids a probability claim but does not establish predictive validity. See the [audit and role ledger](../audits/2026-12-16/README.md).
+
 ## Candidate dimensions
 
 | Dimension | Meaning | Example evidence |

@@ -1,0 +1,383 @@
+{
+  "reviewDate": "2026-12-16",
+  "sources": [
+    {
+      "id": "klarna-2024-release",
+      "url": "https://www.klarna.com/international/press/klarna-ai-assistant-handles-two-thirds-of-customer-service-chats-in-its-first-month/",
+      "accessedAt": "2026-12-16",
+      "retrieval": "retrieved",
+      "verificationScope": "Original-source access check only; not a confirmation of current completion or causal AI replacement."
+    },
+    {
+      "id": "ibm-2023-reuters",
+      "url": "https://www.investing.com/news/stock-market-news/ibm-to-pause-hiring-plans-to-replace-7800-jobs-with-ai--bloomberg-news-3069543",
+      "accessedAt": "2026-12-16",
+      "retrieval": "retrieved",
+      "verificationScope": "Original-source access check only; not a confirmation of current completion or causal AI replacement."
+    },
+    {
+      "id": "duolingo-2024-semafor",
+      "url": "https://www.semafor.com/article/01/09/2024/duolingo-cuts-contractors-as-it-further-embraces-ai",
+      "accessedAt": "2026-12-16",
+      "retrieval": "retrieved",
+      "verificationScope": "Original-source access check only; not a confirmation of current completion or causal AI replacement."
+    },
+    {
+      "id": "hp-2025-results",
+      "url": "https://www.hp.com/us-en/newsroom/press-releases/2025/hp-inc-reports-fiscal-2025-full-year-and-fourth-quarter-results.html",
+      "accessedAt": "2026-12-16",
+      "retrieval": "retrieved",
+      "verificationScope": "Original-source access check only; not a confirmation of current completion or causal AI replacement."
+    },
+    {
+      "id": "salesforce-2025-cxdive",
+      "url": "https://www.customerexperiencedive.com/news/salesforce-future-customer-service-people-ai/759303/",
+      "accessedAt": "2026-12-16",
+      "retrieval": "retrieved",
+      "verificationScope": "Original-source access check only; not a confirmation of current completion or causal AI replacement."
+    },
+    {
+      "id": "ibm-2025-wsj",
+      "url": "https://www.wsj.com/articles/ibm-ceo-says-ai-has-replaced-hundreds-of-workers-but-created-new-programming-sales-jobs-54ea6b58",
+      "accessedAt": "2026-12-16",
+      "retrieval": "retrieved",
+      "verificationScope": "Original-source access check only; not a confirmation of current completion or causal AI replacement."
+    },
+    {
+      "id": "audit7-google-2024",
+      "url": "https://www.reuters.com/technology/google-lays-off-hundreds-working-assistant-software-other-parts-company-2024-01-11/",
+      "accessedAt": "2026-12-16",
+      "retrieval": "access-limited",
+      "verificationScope": "Original-source access check only; not a confirmation of current completion or causal AI replacement."
+    },
+    {
+      "id": "audit7-google-2025",
+      "url": "https://www.reuters.com/technology/alphabets-google-cuts-some-cloud-division-staff-bloomberg-reports-2025-02-26/",
+      "accessedAt": "2026-12-16",
+      "retrieval": "access-limited",
+      "verificationScope": "Original-source access check only; not a confirmation of current completion or causal AI replacement."
+    },
+    {
+      "id": "audit7-microsoft-2024",
+      "url": "https://www.theverge.com/2024/1/25/24049050/microsoft-activision-blizzard-layoffs",
+      "accessedAt": "2026-12-16",
+      "retrieval": "retrieved",
+      "verificationScope": "Original-source access check only; not a confirmation of current completion or causal AI replacement."
+    },
+    {
+      "id": "audit7-microsoft-2025",
+      "url": "https://www.reuters.com/business/world-at-work/microsoft-lay-off-3-workforce-cnbc-reports-2025-05-13/",
+      "accessedAt": "2026-12-16",
+      "retrieval": "access-limited",
+      "verificationScope": "Original-source access check only; not a confirmation of current completion or causal AI replacement."
+    },
+    {
+      "id": "audit7-microsoft-2026",
+      "url": "https://blogs.microsoft.com/blog/2026/07/06/the-latest-in-our-company-transformation/",
+      "accessedAt": "2026-12-16",
+      "retrieval": "retrieved",
+      "verificationScope": "Original-source access check only; not a confirmation of current completion or causal AI replacement."
+    },
+    {
+      "id": "audit7-oracle-2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001341439/000119312526277521/orcl-20260531.htm",
+      "accessedAt": "2026-12-16",
+      "retrieval": "retrieved",
+      "verificationScope": "Original-source access check only; not a confirmation of current completion or causal AI replacement."
+    },
+    {
+      "id": "audit7-oracle-2026-reuters",
+      "url": "https://www.reuters.com/business/world-at-work/oracle-workforce-shrinks-by-about-13-2026-06-22/",
+      "accessedAt": "2026-12-16",
+      "retrieval": "access-limited",
+      "verificationScope": "Original-source access check only; not a confirmation of current completion or causal AI replacement."
+    },
+    {
+      "id": "audit7-atlassian-2026",
+      "url": "https://www.atlassian.com/blog/company-news/atlassian-team-update-march-2026",
+      "accessedAt": "2026-12-16",
+      "retrieval": "retrieved",
+      "verificationScope": "Original-source access check only; not a confirmation of current completion or causal AI replacement."
+    },
+    {
+      "id": "audit7-snap-2026",
+      "url": "https://newsroom.snap.com/organizational-changes-at-snap",
+      "accessedAt": "2026-12-16",
+      "retrieval": "retrieved",
+      "verificationScope": "Original-source access check only; not a confirmation of current completion or causal AI replacement."
+    },
+    {
+      "id": "audit7-block-2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/1512673/000119312526076557/d108590dex991.htm",
+      "accessedAt": "2026-12-16",
+      "retrieval": "retrieved",
+      "verificationScope": "Original-source access check only; not a confirmation of current completion or causal AI replacement."
+    },
+    {
+      "id": "audit7-cisco-2026",
+      "url": "https://blogs.cisco.com/news/our-path-forward",
+      "accessedAt": "2026-12-16",
+      "retrieval": "retrieved",
+      "verificationScope": "Original-source access check only; not a confirmation of current completion or causal AI replacement."
+    },
+    {
+      "id": "audit7-intuit-2026",
+      "url": "https://investors.intuit.com/sec-filings/all-sec-filings/content/0000896878-26-000024/intu-20260520.htm",
+      "accessedAt": "2026-12-16",
+      "retrieval": "retrieved",
+      "verificationScope": "Original-source access check only; not a confirmation of current completion or causal AI replacement."
+    },
+    {
+      "id": "audit7-intuit-2026-email",
+      "url": "https://investors.intuit.com/sec-filings/all-sec-filings/content/0000896878-26-000024/fy26q3-ex9902.htm",
+      "accessedAt": "2026-12-16",
+      "retrieval": "retrieved",
+      "verificationScope": "Original-source access check only; not a confirmation of current completion or causal AI replacement."
+    },
+    {
+      "id": "audit7-coinbase-2026-filing",
+      "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001679788/8ecdb9a8-4a80-474f-8c7c-d767c0a46738.pdf",
+      "accessedAt": "2026-12-16",
+      "retrieval": "retrieved",
+      "verificationScope": "Original-source access check only; not a confirmation of current completion or causal AI replacement."
+    },
+    {
+      "id": "audit7-spotify-2023",
+      "url": "https://newsroom.spotify.com/2023-12-04/an-update-on-december-2023-organizational-changes/",
+      "accessedAt": "2026-12-16",
+      "retrieval": "retrieved",
+      "verificationScope": "Original-source access check only; not a confirmation of current completion or causal AI replacement."
+    },
+    {
+      "id": "audit7-salesforce-2024",
+      "url": "https://www.reuters.com/technology/salesforce-laying-off-700-workers-latest-tech-industry-downsizing-wsj-2024-01-26/",
+      "accessedAt": "2026-12-16",
+      "retrieval": "access-limited",
+      "verificationScope": "Original-source access check only; not a confirmation of current completion or causal AI replacement."
+    },
+    {
+      "id": "audit7-ups-2024",
+      "url": "https://apnews.com/article/6a33df0260fd1db74edd38fa86b46933",
+      "accessedAt": "2026-12-16",
+      "retrieval": "access-limited",
+      "verificationScope": "Original-source access check only; not a confirmation of current completion or causal AI replacement."
+    },
+    {
+      "id": "audit7-dropbox-2024",
+      "url": "https://blog.dropbox.com/topics/company/an-update-from-drew",
+      "accessedAt": "2026-12-16",
+      "retrieval": "retrieved",
+      "verificationScope": "Original-source access check only; not a confirmation of current completion or causal AI replacement."
+    },
+    {
+      "id": "audit7-chegg-2024",
+      "url": "https://investor.chegg.com/Press-Releases/press-release-details/2024/Chegg-Announces-Restructuring-Plan-and-New-Vision-for-Growth/default.aspx",
+      "accessedAt": "2026-12-16",
+      "retrieval": "retrieved",
+      "verificationScope": "Original-source access check only; not a confirmation of current completion or causal AI replacement."
+    },
+    {
+      "id": "audit7-buzzfeed-2023",
+      "url": "https://finance.yahoo.com/news/buzzfeed-shuts-down-news-division-amid-wider-layoffs-155140289.html",
+      "accessedAt": "2026-12-16",
+      "retrieval": "access-limited",
+      "verificationScope": "Original-source access check only; not a confirmation of current completion or causal AI replacement."
+    },
+    {
+      "id": "audit7-tcs-2025",
+      "url": "https://www.moneycontrol.com/news/business/information-technology/not-cutting-jobs-because-of-ai-says-tcs-ceo-krithivasan-on-2-workforce-layoff-plans-13334323.html",
+      "accessedAt": "2026-12-16",
+      "retrieval": "retrieved",
+      "verificationScope": "Original-source access check only; not a confirmation of current completion or causal AI replacement."
+    },
+    {
+      "id": "audit7-infosys-2025",
+      "url": "https://economictimes.indiatimes.com/tech/information-tech/infosys-fires-hordes-of-trainees-says-they-failed-to-clear-internal-assessment/articleshow/118049309.cms",
+      "accessedAt": "2026-12-16",
+      "retrieval": "retrieved",
+      "verificationScope": "Original-source access check only; not a confirmation of current completion or causal AI replacement."
+    },
+    {
+      "id": "audit7-meta-2025",
+      "url": "https://www.reuters.com/technology/meta-prepares-layoffs-monday-internal-memo-2025-02-07/",
+      "accessedAt": "2026-12-16",
+      "retrieval": "access-limited",
+      "verificationScope": "Original-source access check only; not a confirmation of current completion or causal AI replacement."
+    },
+    {
+      "id": "audit7-meta-2026-ap",
+      "url": "https://apnews.com/article/224eee4489cbc227244558ff02f5919a",
+      "accessedAt": "2026-12-16",
+      "retrieval": "access-limited",
+      "verificationScope": "Original-source access check only; not a confirmation of current completion or causal AI replacement."
+    },
+    {
+      "id": "audit7-meta-2026",
+      "url": "https://www.investing.com/news/stock-market-news/exclusivemeta-lays-out-plans-for-may-20-layoffs-restructuring-internal-document-says-4696710",
+      "accessedAt": "2026-12-16",
+      "retrieval": "retrieved",
+      "verificationScope": "Original-source access check only; not a confirmation of current completion or causal AI replacement."
+    },
+    {
+      "id": "audit7-wisetech-2026",
+      "url": "https://www.wisetechglobal.com/media/bc1jtpfs/wisetech-1h26-results-briefing-combined-scripts.pdf",
+      "accessedAt": "2026-12-16",
+      "retrieval": "retrieved",
+      "verificationScope": "Original-source access check only; not a confirmation of current completion or causal AI replacement."
+    },
+    {
+      "id": "audit7-wisetech-2026-abc",
+      "url": "https://www.abc.net.au/news/2026-02-25/wisetech-job-losses-losing-2000-over-next-two-years-coding-era/106387486",
+      "accessedAt": "2026-12-16",
+      "retrieval": "retrieved",
+      "verificationScope": "Original-source access check only; not a confirmation of current completion or causal AI replacement."
+    },
+    {
+      "id": "audit7-wix-2026",
+      "url": "https://www.calcalistech.com/ctechnews/article/hytgvfsxzl",
+      "accessedAt": "2026-12-16",
+      "retrieval": "retrieved",
+      "verificationScope": "Original-source access check only; not a confirmation of current completion or causal AI replacement."
+    },
+    {
+      "id": "audit7-angi-2026-original",
+      "url": "https://ir.angi.com/static-files/d2b30586-1eb9-4872-b0fe-7adb58b43ff2",
+      "accessedAt": "2026-12-16",
+      "retrieval": "retrieved",
+      "verificationScope": "Original-source access check only; not a confirmation of current completion or causal AI replacement."
+    },
+    {
+      "id": "audit7-gm-2026",
+      "url": "https://www.cnbc.com/2026/05/11/gm-layoffs.html",
+      "accessedAt": "2026-12-16",
+      "retrieval": "access-limited",
+      "verificationScope": "Original-source access check only; not a confirmation of current completion or causal AI replacement."
+    },
+    {
+      "id": "audit7-amazon-2025",
+      "url": "https://www.aboutamazon.com/news/company-news/amazon-workforce-reduction",
+      "accessedAt": "2026-12-16",
+      "retrieval": "retrieved",
+      "verificationScope": "Original-source access check only; not a confirmation of current completion or causal AI replacement."
+    },
+    {
+      "id": "audit7-intuit-2024",
+      "url": "https://investors.intuit.com/sec-filings/all-sec-filings/content/0000896878-24-000030/0000896878-24-000030.pdf",
+      "accessedAt": "2026-12-16",
+      "retrieval": "retrieved",
+      "verificationScope": "Original-source access check only; not a confirmation of current completion or causal AI replacement."
+    },
+    {
+      "id": "audit7-cisco-2024",
+      "url": "https://www.sec.gov/Archives/edgar/data/858877/000119312524200636/d878533d8k.htm",
+      "accessedAt": "2026-12-16",
+      "retrieval": "retrieved",
+      "verificationScope": "Original-source access check only; not a confirmation of current completion or causal AI replacement."
+    },
+    {
+      "id": "audit7-paypal-2024",
+      "url": "https://www.investing.com/news/stock-market-news/payments-firm-paypal-to-cut-around-2500-jobs--bloomberg-news-3287392",
+      "accessedAt": "2026-12-16",
+      "retrieval": "retrieved",
+      "verificationScope": "Original-source access check only; not a confirmation of current completion or causal AI replacement."
+    },
+    {
+      "id": "audit7-shopify-2023",
+      "url": "https://www.shopify.com/news/important-team-and-business-changes",
+      "accessedAt": "2026-12-16",
+      "retrieval": "retrieved",
+      "verificationScope": "Original-source access check only; not a confirmation of current completion or causal AI replacement."
+    },
+    {
+      "id": "audit7-groupon-2026-original",
+      "url": "https://www.sec.gov/Archives/edgar/data/1490281/000149028126000013/grpn-20260521.htm",
+      "accessedAt": "2026-12-16",
+      "retrieval": "retrieved",
+      "verificationScope": "Original-source access check only; not a confirmation of current completion or causal AI replacement."
+    },
+    {
+      "id": "audit7-gitlab-2026-html",
+      "url": "https://ir.gitlab.com/news/news-details/2026/GitLab-Reports-First-Quarter-Fiscal-Year-2027-Financial-Results/default.aspx",
+      "accessedAt": "2026-12-16",
+      "retrieval": "retrieved",
+      "verificationScope": "Original-source access check only; not a confirmation of current completion or causal AI replacement."
+    },
+    {
+      "id": "audit7-block-2025",
+      "url": "https://finance.yahoo.com/news/read-email-jack-dorsey-sent-223905747.html",
+      "accessedAt": "2026-12-16",
+      "retrieval": "access-limited",
+      "verificationScope": "Original-source access check only; not a confirmation of current completion or causal AI replacement."
+    },
+    {
+      "id": "audit7-google-2025-engineering",
+      "url": "https://www.reuters.com/technology/google-lays-off-hundreds-employees-android-pixel-group-information-reports-2025-04-11/",
+      "accessedAt": "2026-12-16",
+      "retrieval": "access-limited",
+      "verificationScope": "Original-source access check only; not a confirmation of current completion or causal AI replacement."
+    },
+    {
+      "id": "audit7-hsbc-2026",
+      "url": "https://www.reuters.com/business/world-at-work/hsbc-mulls-job-cuts-that-could-impact-around-20000-roles-bloomberg-news-reports-2026-03-19/",
+      "accessedAt": "2026-12-16",
+      "retrieval": "access-limited",
+      "verificationScope": "Original-source access check only; not a confirmation of current completion or causal AI replacement."
+    },
+    {
+      "id": "audit7-amazon-2026",
+      "url": "https://www.aboutamazon.com/news/company-news/amazon-layoffs-corporate-jan-2026",
+      "accessedAt": "2026-12-16",
+      "retrieval": "retrieved",
+      "verificationScope": "Original-source access check only; not a confirmation of current completion or causal AI replacement."
+    },
+    {
+      "id": "audit7-standard-chartered-2026",
+      "url": "https://www.reuters.com/business/world-at-work/stanchart-cut-more-than-7000-jobs-bank-steps-up-ai-adoption-2026-05-19/",
+      "accessedAt": "2026-12-16",
+      "retrieval": "access-limited",
+      "verificationScope": "Original-source access check only; not a confirmation of current completion or causal AI replacement."
+    },
+    {
+      "id": "audit7-zscaler-2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000156/zs-20260901.htm",
+      "accessedAt": "2026-12-16",
+      "retrieval": "retrieved",
+      "verificationScope": "Original-source access check only; not a confirmation of current completion or causal AI replacement."
+    },
+    {
+      "id": "audit7-paypal-2026",
+      "url": "https://www.sfchronicle.com/tech/article/paypal-san-jose-layoffs-tech-jobs-22416617.php",
+      "accessedAt": "2026-12-16",
+      "retrieval": "retrieved",
+      "verificationScope": "Original-source access check only; not a confirmation of current completion or causal AI replacement."
+    },
+    {
+      "id": "audit7-california-warn",
+      "url": "https://edd.ca.gov/siteassets/files/jobs_and_training/warn/warn_report1.xlsx",
+      "accessedAt": "2026-12-16",
+      "retrieval": "access-limited",
+      "verificationScope": "Original-source access check only; not a confirmation of current completion or causal AI replacement."
+    },
+    {
+      "id": "audit7-uber-2026",
+      "url": "https://www.reuters.com/business/world-at-work/uber-cut-3300-jobs-overhaul-bloomberg-news-reports-2026-09-02/",
+      "accessedAt": "2026-12-16",
+      "retrieval": "access-limited",
+      "verificationScope": "Original-source access check only; not a confirmation of current completion or causal AI replacement."
+    },
+    {
+      "id": "audit7-rapid7-2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/1560327/000156032726000043/rp-20260807.htm",
+      "accessedAt": "2026-12-16",
+      "retrieval": "retrieved",
+      "verificationScope": "Original-source access check only; not a confirmation of current completion or causal AI replacement."
+    },
+    {
+      "id": "audit7-angi-2026-update",
+      "url": "https://www.sec.gov/Archives/edgar/data/1705110/000170511026000078/angi-20260630.htm",
+      "accessedAt": "2026-12-16",
+      "retrieval": "retrieved",
+      "verificationScope": "Original-source access check only; not a confirmation of current completion or causal AI replacement."
+    }
+  ]
+}

@@ -1,6 +1,14 @@
 # Sources
 
+[December 17 implementation evidence](data-notes/2026-12-17-landscape-refresh.md) supersedes the December 16 baseline where an implemented correction is explicitly recorded. Application publication remains separate.
+
 This file tracks public source families used or planned for Skynet Jobs research. Entries should be expanded over time with specific documents, URLs, publication dates, access dates, and notes.
+
+## December 2026 accuracy review
+
+The [December 16 audit](audits/2026-12-16/README.md) records current source checks and interpretation limits. Its [fact register](audits/2026-12-16/verified-facts.json) includes Challenger's November 2026 release, IFR's 2026 industrial report, BLS occupational projections and November employment release, McKinsey's 2025/2026 surveys, original productivity studies, Klarna's workload claim, Microsoft's annual report, FICO's October filing and OpenAI's Sora discontinuation notice. [The wage ledger](audits/2026-12-16/transition-wages.csv) records 13 exact May 2025 BLS subgroup medians.
+
+Separate manifests document workforce, tool and learning-source access. An accessed landing page is not proof of an employment outcome, completed layoff, current enrollment price or independently validated score. The proposed corrections are research findings; no application metric changed in this audit.
 
 ## November 2026 editorial research packet
 
