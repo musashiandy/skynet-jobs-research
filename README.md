@@ -1,5 +1,7 @@
 # Skynet Jobs Research
 
+**Production refresh verified December 17:** [merge, deployment, and live-check record](data-notes/2026-12-17-landscape-release.md).
+
 [December 17 implementation evidence](data-notes/2026-12-17-landscape-refresh.md) supersedes the December 16 baseline where an implemented correction is explicitly recorded. Application publication remains separate.
 
 Public research notes, source references, methodology, and data provenance for [Skynet Jobs](https://jobs.skynetproxy.com), the AI job-risk tracker from SkynetProxy.

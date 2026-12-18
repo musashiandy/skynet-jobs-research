@@ -2,6 +2,8 @@
 
 ## 2026-12-17
 
+- Recorded owner-authorized main-branch merge, successful production deployment and ten live HTTPS checks. Feed/sitemap counts and exclusion of four future releases were verified separately from source review. See [release verification](data-notes/2026-12-17-landscape-release.md).
+
 - Added the landscape implementation ledger and public factual/source extracts for 60 occupational mappings, 30 tools, five workforce additions and seven article corrections.
 - Recorded current BLS, Challenger, IFR, McKinsey and Anthropic observations with source periods, populations and limits; kept the December 16 audit as the historical baseline.
 - Documented withdrawal of unsupported annual-change, productivity and maturity numbers, overlapping-sector aggregates, and deterministic career assertions. Legacy indices remain uncalibrated and explicitly labeled.

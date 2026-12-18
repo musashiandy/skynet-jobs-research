@@ -1,6 +1,6 @@
 # AI jobs landscape refresh — December 17, 2026
 
-Status: evidence-backed application revision prepared for review on a feature branch; production publication is separate. Companion research publication is authorized by the owner’s request. This is an AI-assisted primary-source review, not independent human sign-off or blanket accuracy certification.
+Status: the owner-authorized application revision is merged into `main`, deployed, and verified live. See the [release verification record](2026-12-17-landscape-release.md). This remains an AI-assisted primary-source review, not independent human sign-off or blanket accuracy certification.
 
 The [December 16 audit](../audits/2026-12-16/README.md) is the baseline. The [machine-readable evidence packet](../refreshes/2026-12-17/README.md) records the replacement data, sources, limits, and article corrections. Historical audit findings are preserved rather than rewritten as if corrections already existed.
 
